@@ -7,6 +7,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blog_data import POSTS, LANES, DATE, DATE_ISO
+from hub_data import HUBS, SPOKES, HUBS_BY_SLUG
 from common import head, nav, cta_band, FOOTER, e
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -315,9 +316,19 @@ def index_page(live_slugs):
 '''
 
 
+def hub_fragment_path(spoke):
+    return os.path.join(REPO, 'tools', 'hubs', spoke['hub'], spoke['slug'] + '.html')
+
+
+def live_hub_spokes():
+    return [s for s in SPOKES if os.path.exists(hub_fragment_path(s))]
+
+
 def sitemap(live_slugs):
-    urls = ['/', '/about', '/contact', '/blog/']
+    urls = ['/', '/about', '/contact', '/blog/', '/guides/']
     urls += [f'/services/{lane}' for lane in LANES]
+    urls += [f"/{h['slug']}/" for h in HUBS]
+    urls += sorted(f"/{s['hub']}/{s['slug']}" for s in live_hub_spokes())
     urls += [f'/blog/{s}' for s in sorted(live_slugs)]
     entries = '\n'.join(
         f'  <url><loc>https://hurbs.io{u}</loc><lastmod>{DATE_ISO}</lastmod></url>' for u in urls)
@@ -354,6 +365,18 @@ def llms_txt(live_slugs):
              '- [About](https://hurbs.io/about): who Hurbs is, how we work',
              '- [Contact](https://hurbs.io/contact): email mason@hurbs.io, (832) 457-4317',
              '']
+    live_spoke_slugs = {s['slug'] for s in live_hub_spokes()}
+    lines += ['## Guides (topic hubs)', '',
+              '- [All guides](https://hurbs.io/guides/)']
+    for h in HUBS:
+        lines.append(f"- [{h['title']} guide](https://hurbs.io/{h['slug']}/): {h['description']}")
+        for _, slugs in h['sections']:
+            for slug in slugs:
+                if slug in live_spoke_slugs:
+                    from hub_data import SPOKES_BY_SLUG
+                    s = SPOKES_BY_SLUG[slug]
+                    lines.append(f"  - [{s['title']}](https://hurbs.io/{h['slug']}/{s['slug']}): {s['description']}")
+    lines.append('')
     for lane, (num, color, lane_title) in LANES.items():
         lines += [f'## {lane_title}', '',
                   f'- [Service page](https://hurbs.io/services/{lane})']
@@ -362,12 +385,20 @@ def llms_txt(live_slugs):
                 lines.append(f"- [{p['title']}](https://hurbs.io/blog/{p['slug']}): {p['description']}")
         lines.append('')
     lines += ['## Full content', '',
-              '- [llms-full.txt](https://hurbs.io/llms-full.txt): every blog post in full, as plain text', '']
+              '- [llms-full.txt](https://hurbs.io/llms-full.txt): every guide and blog post in full, as plain text', '']
     return '\n'.join(lines)
 
 
 def llms_full_txt(live_slugs):
-    parts = ['# Hurbs LLC: full blog content', '', f'> {SITE_BLURB}', '']
+    parts = ['# Hurbs LLC: full site content', '', f'> {SITE_BLURB}', '']
+    for s in live_hub_spokes():
+        h = HUBS_BY_SLUG[s['hub']]
+        body = strip_html(open(hub_fragment_path(s), encoding='utf-8').read())
+        parts += [f"# {s['title']}", '',
+                  f"URL: https://hurbs.io/{s['hub']}/{s['slug']}",
+                  f"Guide: {h['title']} (https://hurbs.io/{s['hub']}/)",
+                  f"Summary: {s['description']}", '',
+                  body, '', '---', '']
     for p in POSTS:
         if p['slug'] not in live_slugs:
             continue

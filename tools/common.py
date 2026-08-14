@@ -74,6 +74,7 @@ def nav(active=None):
     <a href="/" class="nav-logo"><img src="/img/hurbs.svg" alt="Hurbs LLC"></a>
     <div class="nav-links">
       <a href="/#services"{cls('services')}>Services</a>
+      <a href="/guides/"{cls('guides')}>Guides</a>
       <a href="/blog/"{cls('blog')}>Blog</a>
       <a href="/about"{cls('about')}>About</a>
       <a href="/contact"{cls('contact')}>Contact</a>
