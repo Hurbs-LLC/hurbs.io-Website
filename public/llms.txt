@@ -8,6 +8,40 @@
 - [About](https://hurbs.io/about): who Hurbs is, how we work
 - [Contact](https://hurbs.io/contact): email mason@hurbs.io, (832) 457-4317
 
+## Guides (topic hubs)
+
+- [All guides](https://hurbs.io/guides/)
+- [Managed IT guide](https://hurbs.io/managed-it/): What managed IT services are, what they cost, and how to pick a provider. A plain-English guide for owners comparing MSPs, in-house hires, and break-fix.
+  - [MSP or in-house IT: the actual math](https://hurbs.io/managed-it/msp-vs-in-house): Salary, coverage, and skills breadth: when outsourced IT wins, when your first IT hire makes sense, and the head count where the answer flips.
+  - [Break-fix vs managed: paying for fires or fire prevention](https://hurbs.io/managed-it/break-fix-vs-managed): Hourly IT looks cheaper until the outage. How break-fix and managed contracts differ, whose incentives point where, and when hourly is honestly fine.
+  - [Co-managed IT: keep your tech, add a bench](https://hurbs.io/managed-it/co-managed-it): How internal IT and an outside crew split the work: who owns the help desk, who owns projects, and the handoffs that make it work instead of turf war.
+  - [What managed IT actually costs](https://hurbs.io/managed-it/what-managed-it-costs): Per-user, per-device, and flat-rate pricing with real ranges, what is and isn't included, and the sales tactics that should make you slow down.
+  - [IT support SLAs: what the response times really promise](https://hurbs.io/managed-it/it-support-sla): Response vs resolution, priority levels in plain English, and the questions that separate a real SLA from a marketing page.
+  - [The first 90 days with a managed IT provider](https://hurbs.io/managed-it/first-90-days-managed-it): Audit, documentation, patching catch-up, backup verification. What a competent provider does in the first three months, so you know if yours did.
+  - [How to switch IT providers without getting burned](https://hurbs.io/managed-it/switching-msp): The offboarding checklist: admin credentials, documentation, licenses, domain, backups. What to collect before you give notice, and the overlap window that saves you.
+- [Business Continuity guide](https://hurbs.io/business-continuity/): Business continuity for small business: what downtime costs, how to write a continuity plan, backups vs disaster recovery, and the drills that prove it all works.
+  - [What an hour of downtime costs you](https://hurbs.io/business-continuity/cost-of-downtime): A worked formula: lost revenue, idle payroll, recovery cost, and the slower losses. Put a dollar number on downtime so continuity spending sizes itself.
+  - [Find your single points of failure before they find you](https://hurbs.io/business-continuity/single-points-of-failure): One internet line, one server, one person with the passwords, one domain login. The audit walk-through that lists what takes you down, ranked by fix cost.
+  - [Write a business continuity plan that fits on five pages](https://hurbs.io/business-continuity/business-continuity-plan): Contact tree, systems list with priorities, workarounds, vendor numbers, and a paper copy. The continuity plan a small business will actually use.
+  - [A backup strategy for everything, not just the server](https://hurbs.io/business-continuity/backup-strategy-small-business): Laptops, the server, Microsoft 365, QuickBooks, the website. Inventory what you'd cry about losing, then match each item to a backup that fits.
+  - [Backup is a copy. Disaster recovery is a plan.](https://hurbs.io/business-continuity/disaster-recovery-vs-backup): Backups store data; disaster recovery gets you operating again. RTO and RPO in plain words, plus the three recovery tiers and what each costs.
+  - [Test the plan: tabletop drills and restore days](https://hurbs.io/business-continuity/continuity-testing): A one-hour tabletop per quarter, a restore drill twice a year, a failover test once. The testing calendar that turns a paper plan into a real one.
+  - [Ransomware recovery: decisions to make before the bad day](https://hurbs.io/business-continuity/ransomware-recovery): Immutable backups, the insurer's hotline, the pay-or-rebuild question, and the restore order. The decisions that are cheap now and brutal during.
+- [Cloud Migration guide](https://hurbs.io/cloud-migration/): A cloud migration guide for small business: when the cloud beats the closet server, what a migration really costs, what to move first, and the mistakes to skip.
+  - [On-prem vs cloud: when the closet server should stay](https://hurbs.io/cloud-migration/on-prem-vs-cloud): Steady workloads, big local files, and paid-off hardware argue for staying. Remote teams, aging servers, and spiky loads argue for moving. The real decision framework.
+  - [What a cloud migration really costs](https://hurbs.io/cloud-migration/cloud-migration-costs): One-time costs the calculators skip: planning, parallel running, data transfer, training. Plus the monthly delta and the egress line that surprises everyone.
+  - [The cloud readiness checklist we run before any migration](https://hurbs.io/cloud-migration/cloud-readiness-checklist): App inventory, dependency mapping, bandwidth reality check, licensing, identity, and a rollback plan. The checklist that finds surprises while they're still cheap.
+  - [What to move first: email, files, apps, then servers](https://hurbs.io/cloud-migration/what-to-move-first): Migrations fail from ambition, not difficulty. Why email goes first, servers go last, and each quiet win buys trust for the next step.
+  - [Six cloud migration mistakes we keep getting hired to fix](https://hurbs.io/cloud-migration/cloud-migration-mistakes): Lifting everything as-is, skipping cost tuning, training nobody, leaving the old server running. The six mistakes behind most of our cloud rescue calls.
+  - [After the migration: the month-two checklist](https://hurbs.io/cloud-migration/after-the-migration): Decommission the old gear, set a monthly cost review, wire up monitoring, review access, and back up the cloud itself. Cutover isn't the finish line.
+- [AI at Work guide](https://hurbs.io/ai-at-work/): A practical guide to AI for small business: where AI actually saves hours, which tools to buy, the one-page policy to write, and how to measure whether it paid off.
+  - [Where AI helps first: five jobs worth automating](https://hurbs.io/ai-at-work/where-ai-helps-first): Drafting, summarizing, extraction, triage, and lookup. The five jobs where AI reliably saves hours, and how to run a two-week pilot on one of them.
+  - [Picking AI tools: built-in, off-the-shelf, or custom](https://hurbs.io/ai-at-work/ai-tools-small-business): Copilot and Gemini inside your suite, standalone assistants, or an API build. The three tiers, what each costs, and why the answer follows where your work lives.
+  - [The one-page AI policy your team needs](https://hurbs.io/ai-at-work/company-ai-policy): Approved tools, what data never gets pasted where, when a human reviews, and who to ask. A one-page policy template, section by section.
+  - [AI security risks, in plain English](https://hurbs.io/ai-at-work/ai-security-risks): Client data leaking through consumer tools, vendors training on your inputs, prompt injection, and over-permissioned AI agents. The risks and the controls, minus the panic.
+  - [AI is only as good as your documents](https://hurbs.io/ai-at-work/ai-data-readiness): AI that reads your files inherits your file chaos. Naming, sources of truth, and the cleanup pass that makes AI answers trustworthy instead of confidently wrong.
+  - [Measuring AI ROI: hours saved or it didn't happen](https://hurbs.io/ai-at-work/measuring-ai-roi): Baseline the task before the pilot, count review time against the savings, and kill anything that hasn't paid off in 90 days. The scorecard, with a worked example.
+
 ## IT Support & Managed Services
 
 - [Service page](https://hurbs.io/services/it-support)
@@ -162,4 +196,4 @@
 
 ## Full content
 
-- [llms-full.txt](https://hurbs.io/llms-full.txt): every blog post in full, as plain text
+- [llms-full.txt](https://hurbs.io/llms-full.txt): every guide and blog post in full, as plain text

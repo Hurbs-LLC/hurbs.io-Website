@@ -1,6 +1,902 @@
-# Hurbs LLC: full blog content
+# Hurbs LLC: full site content
 
 > Hurbs LLC (hurbs.io) is Mason Herbel's hands-on IT shop, based in Los Angeles with headquarters in Houston, TX, serving businesses nationwide (on-site anywhere in the US). Services: IT support & managed services, cloud setup & migration, cybersecurity, custom software, networks & infrastructure, data & AI analytics, digital transformation, and IT staffing & recruiting. No contact forms: email mason@hurbs.io or call (832) 457-4317. Hurbs is part of the Lepida family (Lepida is the holding company).
+
+# MSP or in-house IT: the actual math
+
+URL: https://hurbs.io/managed-it/msp-vs-in-house
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: Salary, coverage, and skills breadth: when outsourced IT wins, when your first IT hire makes sense, and the head count where the answer flips.
+
+At some point every growing business asks the same question: keep paying an outside crew, or hire our own IT person. The honest answer depends on head count, complexity, and what you need covered at 2 p.m. on a Tuesday versus 2 a.m. on a Saturday. Here's the math we walk clients through, including the cases where we tell them to hire.
+
+## What an in-house hire really costs
+
+A capable generalist IT admin runs $65,000 to $95,000 in salary depending on market, plus 25 to 30 percent in taxes, benefits, and overhead. Call it $85,000 to $120,000 all-in. Then add the parts the salary line hides:
+
+- Tooling. Monitoring, patching, ticketing, and backup software are licensed per business, and one-company pricing is worse than the pooled rates a provider gets. Budget $500 to $1,500 a month.
+- Coverage gaps. One person takes vacations, gets sick, and sleeps. When they're out, you have nobody.
+- Skills breadth. Networking, servers, security, cloud, and phone systems are different specialties. One hire is strong in two or three and googles the rest.
+- Turnover. Good admins get recruited. When yours leaves, everything they knew leaves too, which is why documentation matters more than any single hire.
+
+## What managed IT costs for comparison
+
+A 20-person company typically pays $2,000 to $4,000 a month for full coverage, so $24,000 to $48,000 a year. Details are in our pricing guide, but the shape of the comparison is: managed IT costs a third to half of one hire, includes the tooling, and doesn't take vacations.
+
+## The head-count rule of thumb
+
+Under about 40 employees, outsourced almost always wins on cost and coverage. There isn't enough daily work to fill an IT person's week, and you're paying full-time money for part-time need.
+
+Between 40 and 100 employees, it depends on complexity. A 60-person law office with cloud everything might stay fully outsourced forever. A 50-person shop with specialized equipment, on-site servers, and constant hands-on needs may justify a first hire.
+
+Past 100 employees, you usually want at least one person on payroll who owns IT internally, with an outside crew behind them. That split has a name, and it works well. See co-managed IT.
+
+## When we tell people to hire
+
+We're a managed IT shop, so discount this however you like, but we've told plenty of prospects to hire instead. The signals: your team files dozens of tickets a day, most issues need physical presence, you run gear that demands a specialist, or IT is genuinely core to your product. In those cases an outside provider is the wrong shape, and a good sysadmin hire beats any contract.
+
+## The hybrid most people land on
+
+Plenty of businesses split it: an office manager or power user handles password resets and printer jams, and an outside crew handles servers, security, patching, and projects. That works fine as long as somebody writes down who owns what. When nobody does, things fall in the gap, and the gap is where outages live.
+
+---
+
+# Break-fix vs managed: paying for fires or fire prevention
+
+URL: https://hurbs.io/managed-it/break-fix-vs-managed
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: Hourly IT looks cheaper until the outage. How break-fix and managed contracts differ, whose incentives point where, and when hourly is honestly fine.
+
+Break-fix means you call when something breaks and pay by the hour. Managed means you pay a flat monthly fee and the provider keeps things from breaking. The difference sounds like billing. It's actually incentives, and incentives decide how your IT gets treated.
+
+## How break-fix works
+
+You have a tech or a small shop you call when the server acts up. They bill $100 to $200 an hour, often with a minimum. No contract, no monthly fee. When nothing breaks, you pay nothing.
+
+The catch is what nobody is doing between calls. Nobody is patching, nobody is checking that backups ran, nobody is watching the disk that's about to fail. Break-fix IT finds problems the same way you do: when they've already cost you a workday.
+
+## How managed works
+
+A flat monthly fee covers monitoring, patching, help desk, and maintenance. The provider makes the same money whether you call once or fifty times, so their profit lives in preventing the fifty calls. Your quiet month and their good month are the same month. That alignment is the whole product.
+
+## The incentive problem, said plainly
+
+A break-fix shop earns more when you have more problems. Most are honest people who don't milk it, but the structure rewards big cleanup projects over boring prevention, and structure wins over time. A managed provider earns more when you have fewer problems. Neither model makes anyone a saint. One just points the money at prevention.
+
+## What the outage math looks like
+
+A 15-person company at break-fix rates might spend $3,000 in a bad year on hourly calls, against $30,000 or so for managed coverage. Cheaper, until the year includes a dead server with an untested backup. Two days of 15 people idle plus emergency recovery runs well past $20,000, and that's the mild version. We walk through that arithmetic in what an hour of downtime costs. Break-fix pricing looks good precisely because it excludes the expensive part.
+
+## When break-fix is honestly fine
+
+- You're tiny. Five people or fewer on laptops with everything in Microsoft 365 or Google Workspace. There isn't much to manage yet.
+- Downtime is cheap for you. If email being down for a day is an annoyance instead of a payroll fire, prevention buys you less.
+- No sensitive data. No card numbers, patient records, or client files that make a breach an existential event.
+- Somebody techy on staff already handles the small stuff and just needs backup for the big stuff.
+
+If that's you, keep a good hourly tech's number and don't let anyone scare you into a contract. Revisit when head count grows or the first real outage stings.
+
+## The middle option
+
+Some providers offer monitoring-only plans: a small monthly fee for patching, backup checks, and alerts, with actual fixes billed hourly. It's a reasonable bridge for businesses that have outgrown pure break-fix but aren't ready for full management. Ask about it. Shops that only quote the full plan when a smaller one fits are telling you something about how the rest of the relationship will go.
+
+---
+
+# Co-managed IT: keep your tech, add a bench
+
+URL: https://hurbs.io/managed-it/co-managed-it
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: How internal IT and an outside crew split the work: who owns the help desk, who owns projects, and the handoffs that make it work instead of turf war.
+
+Co-managed IT means your internal tech and an outside crew share the work on purpose. It's the normal shape for businesses big enough to have an IT person but not big enough to have an IT department. Done right, your person stops drowning and the outside crew stays out of their way. Done wrong, it's a turf war with a monthly invoice.
+
+## Why this arrangement exists
+
+One internal IT person is a bottleneck by definition. They can't be strong in everything, they can't be awake at 3 a.m., and they can't take a vacation without the office holding its breath. But they know the business, the people, and the weird payroll system in a way no outsider ever will. Co-managed keeps that knowledge and rents everything else: after-hours monitoring, enterprise tooling at pooled prices, specialists for the projects one generalist shouldn't solo.
+
+## The split that works
+
+Most co-managed setups land near this division:
+
+- Internal IT owns: day-to-day help desk, new-hire setups, vendor relationships, anything requiring a walk to someone's desk, and the institutional knowledge.
+- The outside crew owns: monitoring and alerting, patch management, backup verification, security stack, after-hours response, and escalations past the internal person's comfort zone.
+- Shared, with a named owner: projects. A server migration might be the crew's project with your person as the inside hands, or your person's project with the crew on call. Either works. Unnamed ownership doesn't.
+
+## The three failure modes
+
+- Fuzzy boundaries. Both sides assume the other patched the server. Nobody did. The fix is a written responsibility list, reviewed quarterly. Boring, effective.
+- The provider treats your tech as a threat. Some MSPs quietly position to replace internal staff. Ask directly how they work alongside internal IT and listen for respect or salesmanship.
+- Your tech treats the provider as a threat. Understandable, and mostly solved by being plain that the crew exists so they can take vacations and stop working weekends, not to replace them. Involve them in choosing the provider. If they screen the candidates, they'll make the winner succeed.
+
+## What it costs
+
+Less than full management, since your person absorbs the front-line volume. Providers usually price it per-device or as a reduced per-user rate, commonly 30 to 50 percent under full coverage for the same head count. Pricing mechanics are in what managed IT costs.
+
+## How to know it's working
+
+Six months in, ask three questions. Has your IT person taken a real vacation? Are patches and backup checks happening on a schedule someone can show you? Does anything live in exactly one person's head? The last one has a cheap fix and it's called documentation. If the answers are yes, yes, and no, the arrangement is doing its job.
+
+---
+
+# What managed IT actually costs
+
+URL: https://hurbs.io/managed-it/what-managed-it-costs
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: Per-user, per-device, and flat-rate pricing with real ranges, what is and isn't included, and the sales tactics that should make you slow down.
+
+Managed IT pricing is not a mystery, but plenty of providers act like it is. Here are the models, the real ranges, what's included, and the sales moves that should slow you down. We publish this because pricing opacity mostly benefits the seller.
+
+## The three pricing models
+
+- Per-user. The most common. You pay for each employee, and their devices ride along. Typical range: $100 to $200 per user per month for full coverage. A 20-person office lands at $2,000 to $4,000 monthly.
+- Per-device. You pay for each managed machine: workstations maybe $30 to $60, servers $100 to $400. Fits businesses where devices outnumber people (shops, clinics, warehouses) or the reverse.
+- Flat monthly. One negotiated number for the whole environment. Simple, predictable, and worth revisiting yearly so it tracks your actual size.
+
+Why the wide ranges: market, on-site expectations, compliance needs (HIPAA raises the floor), server count, and how much security is bundled versus sold separately.
+
+## What full coverage should include
+
+Help desk, remote monitoring, patching, backup management with actual restore testing, endpoint protection, email security, and vendor wrangling. If any of those are add-ons, price the package with them added before comparing quotes.
+
+## What legitimately costs extra
+
+Projects (migrations, office moves, new server builds), hardware, software licenses passed through, and after-hours emergencies on some plans. None of that is a red flag. A quote that buries routine monitoring or backup testing in the "extra" column is.
+
+## Sales tactics that should slow you down
+
+We compete against these pitches, so judge our motives accordingly. But watch for:
+
+- Fear pricing. A quote justified mostly by breach horror stories. Fear is a discount on scrutiny. Real risk gets sized with numbers, like your own downtime math, not with headlines.
+- The expiring discount. "This price is good until Friday." Managed IT is a years-long relationship. Any provider who needs you to skip diligence is telling you what their renewals look like.
+- Three-year terms with auto-renewal. Long terms benefit the seller. One year is normal; month-to-month after year one is better. Check the renewal notice window before signing, not after.
+- Per-user pricing that quietly excludes servers. The headline number looks great until the environment audit adds them back. Get the all-in monthly figure in writing.
+- No offboarding terms. If the contract is silent on how you get your passwords and documentation back when you leave, that silence is the answer. See switching providers for what to demand.
+
+## How to compare quotes
+
+Normalize to one number: total monthly cost for your real head count and device list with security, backup, and after-hours coverage included. Then compare that against the in-house math and against what downtime costs you. Cheapest is not the goal. Cheapest almost always shows up later as the outage that made someone switch to us.
+
+---
+
+# IT support SLAs: what the response times really promise
+
+URL: https://hurbs.io/managed-it/it-support-sla
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: Response vs resolution, priority levels in plain English, and the questions that separate a real SLA from a marketing page.
+
+An SLA (service level agreement) is the part of an IT contract that says how fast the provider shows up when something breaks. It's also where marketing does its best work, because "15-minute response" sounds like a promise about your problem getting fixed and usually isn't. Here's how to read one.
+
+## Response is not resolution
+
+The distinction that matters most. Response time is how fast a human acknowledges your ticket. Resolution time is how fast your problem is fixed. An SLA can promise 15-minute response and deliver it by having someone email "we're looking into it" while nothing happens for two days. Most SLAs only bind response, because resolution is genuinely hard to promise. That's fair. What you want is a provider who reports both numbers, so you can see what "we responded" actually led to.
+
+## Priority levels, translated
+
+SLAs sort tickets into priorities, usually P1 through P4. In plain words:
+
+- P1, everything is on fire. Server down, network down, nobody can work. Typical promise: response in 15 to 60 minutes, work continues until it's fixed.
+- P2, a group is blocked. A department's app is down, a shared drive is gone. Response in 1 to 4 hours.
+- P3, one person is stuck. A laptop won't start, email won't sync. Response in 4 to 8 business hours.
+- P4, annoying but livable. Slow machine, new monitor request. A day or two.
+
+Read who assigns the priority. If the provider classifies unilaterally, your outage can become their P3. Good contracts define priorities by business impact in plain language and give you an escalation path when you disagree.
+
+## Questions that separate a real SLA from a page of marketing
+
+- What are the hours? "24/7 monitoring" often means software watches all night, not people. Ask what happens when the alert fires at 3 a.m. and who exactly wakes up.
+- Is there a remedy? An SLA without consequences is a mood board. Service credits for missed targets are standard; ask how often they've been paid out.
+- What's the time-to-human? Response clocks can be satisfied by autoresponders. Ask how long until a person who can actually fix things is engaged. This is the metric that predicts how support will feel.
+- Do you get reports? Monthly ticket and response stats should arrive without asking. Providers who measure themselves in front of you tend to be the ones hitting their numbers.
+
+## What we think SLAs are actually for
+
+Honestly: the SLA is a floor, not the relationship. A shop that needs the contract to make them answer the phone will find the letter of it. A good shop beats its SLA all year and the document just sits there. Use the SLA to filter out the first kind, then judge the second kind by their first 90 days. The paper tells you the minimum. The onboarding tells you the truth.
+
+---
+
+# The first 90 days with a managed IT provider
+
+URL: https://hurbs.io/managed-it/first-90-days-managed-it
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: Audit, documentation, patching catch-up, backup verification. What a competent provider does in the first three months, so you know if yours did.
+
+The first three months with a managed IT provider are where you find out what you actually bought. Good providers follow a sequence that looks roughly like the one below. If yours skipped most of it, that's worth a direct conversation, whether "yours" is us or anyone else.
+
+## Month one: find out what exists
+
+- The audit. Every device, server, license, account, and vendor gets inventoried. You should end month one with an asset list you've never had before, including the forgotten server under the stairs. Especially the forgotten server under the stairs.
+- Credential collection. Admin passwords, domain registrar, DNS, ISP account, software licenses, all gathered into a proper password manager, with you holding emergency access. If your provider becomes the only party who can log into your own systems, you've traded a risk for a hostage situation. See what leaving looks like for why this matters on day one, not day last.
+- Agent rollout. Monitoring software goes on every machine, quietly building the picture: disk health, patch status, aging hardware, that one PC still running an OS from two presidents ago.
+
+## Month two: stop the bleeding
+
+- Patching catch-up. Most new environments arrive months behind on updates. Expect a burst of scheduled restarts, then silence as automated patching takes over.
+- Backup verification. Not "backups are configured." An actual restore test, with a result someone shows you. A surprising fraction of new clients arrive with backups that have been quietly failing for months. This is the single highest-value thing a new provider does.
+- Security floor. MFA on email and admin accounts, endpoint protection deployed, obvious holes closed. The fancy stuff can wait. The floor can't.
+
+## Month three: make it durable
+
+- Documentation. Network map, credentials, vendor list, and runbooks, written down where you can see them. Documentation is the difference between a provider and a dependency.
+- The baseline report. A plain-English summary: what they found, what they fixed, what they recommend next year, roughly what it costs. This becomes the yardstick every future quarter gets measured against.
+- Rhythm. Ticket flow is settled, response times are observable, and you can compare reality against the SLA you signed.
+
+## Red flags by day 90
+
+No asset inventory you can look at. No restore test you've seen evidence of. Credentials still scattered, or worse, held only by them. Every conversation is an upsell. Any one of these is a bad sign. Two or more means the audit they skipped is the audit their replacement will run. The offboarding you'd face is covered in switching providers without getting burned.
+
+---
+
+# How to switch IT providers without getting burned
+
+URL: https://hurbs.io/managed-it/switching-msp
+Guide: Managed IT (https://hurbs.io/managed-it/)
+Summary: The offboarding checklist: admin credentials, documentation, licenses, domain, backups. What to collect before you give notice, and the overlap window that saves you.
+
+Leaving an IT provider is like changing banks, except the bank knows all your passwords. Most switches go fine. The ones that don't go bad the same way: the business gave notice before collecting what was theirs. Do this in order and the worst case becomes an awkward month instead of a hostage negotiation.
+
+## Know when it's time
+
+Slow responses that used to be fast. Quarterly reviews that stopped happening. Every ticket becoming a quote. Turnover on their side so you never talk to the same tech twice. And the big one: you ask for your own documentation and get vagueness. Any of these alone is a conversation. Several together is a decision.
+
+## Before you say a word: the collection phase
+
+While the relationship is still normal, gather what's yours. This is all reasonable to request at any time, which is exactly why you request it now.
+
+- Admin credentials. Microsoft 365 or Google admin, domain registrar, DNS host, firewall, server admin accounts, backup console. Verify each login yourself. A password list you haven't tested is a list of guesses.
+- Documentation. Network map, device inventory, license list, vendor accounts, and any runbooks. If it doesn't exist, that's informative too. See what documentation should cover.
+- License ownership. Confirm Microsoft 365, antivirus, and backup licenses are in your name, not bundled under their agreement. Bundled licenses vanish when the contract does.
+- Backup access. Where do backups live, and can you reach them without the provider? Run a restore test before the transition, not during.
+- The contract. Reread notice period, auto-renewal date, and offboarding obligations. Missing a renewal window can cost you a year.
+
+## The switch itself
+
+Pick the new provider before leaving the old one, and let the new crew drive the technical handover. They've done this dance and know what to grab. Aim for a short overlap window, two to four weeks, where the old provider is still contractually obligated while the new one runs their onboarding. Yes, you'll pay both for a month. It's the cheapest insurance in this whole process.
+
+On cutover day: rotate every admin password, remove the old provider's remote-access agents from every machine, revoke their accounts, and confirm monitoring alerts now flow to the new crew. Offboard the old provider with the same rigor you'd offboard an employee, because access-wise, that's what they were.
+
+## If the provider goes hostile
+
+Rare, but it happens: stalled handovers, surprise "offboarding fees" not in the contract, credentials that arrive slowly or wrong. Stay boring. Put every request in writing, cite the contract, and involve a lawyer for one sharp letter if needed. Registrars and platform vendors have ownership-recovery processes when accounts are provably your business's. Hostility is miserable, but it mostly just delays. The collection phase you did earlier is what keeps it from doing worse.
+
+---
+
+# What an hour of downtime costs you
+
+URL: https://hurbs.io/business-continuity/cost-of-downtime
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: A worked formula: lost revenue, idle payroll, recovery cost, and the slower losses. Put a dollar number on downtime so continuity spending sizes itself.
+
+Continuity planning has a budget problem: nobody knows what they're protecting against, so they either spend nothing or buy whatever the scariest salesperson suggested. The fix is one number: what an hour of downtime costs your business. It takes twenty minutes to calculate and it sizes every decision after it.
+
+## The formula
+
+Downtime cost per hour = lost revenue + idle payroll + recovery cost + the slow losses.
+
+- Lost revenue. Annual revenue divided by your operating hours gives revenue per hour. Then be honest about how much actually stops. An online store loses close to 100 percent when the site is down. A consultancy might lose 20 percent for an email outage, because people can still think without email, barely.
+- Idle payroll. Loaded hourly cost of your team times the fraction who can't work. Fifteen people at $40 an hour loaded, three-quarters blocked, is $450 an hour, and it runs whether or not revenue does.
+- Recovery cost. Emergency IT rates ($150 to $300 an hour), rush hardware, overnight shipping, overtime for the catch-up. Bad outages spend money at both ends.
+- The slow losses. The customer who hit a dead site and bought elsewhere, the missed bid deadline, the reputation dent. Hard to compute, so pick a conservative estimate and label it. Zero is the one number that's definitely wrong.
+
+## A worked example
+
+A 15-person services firm doing $2.5M a year, roughly 2,000 operating hours, so $1,250 revenue per hour. Their file server dies at 10 a.m. Tuesday.
+
+- Revenue impact, call it 60 percent stopped: $750 per hour
+- Idle payroll: 15 people × $40 × 0.75 = $450 per hour
+- Running total: $1,200 per hour, before recovery costs
+
+With backups that were tested and a spare to restore to, they're back in 4 hours: roughly $5,000 plus recovery labor. With an untested backup that turns out broken, they're rebuilding for two days: north of $19,000, plus data re-entry, plus the slow losses. Same failure, 4x the bill. The difference was a restore drill that costs a few hundred dollars a year.
+
+## What to do with your number
+
+Run the math for your three or four ugliest scenarios: server death, internet outage, ransomware, key system down. Then compare each hourly cost against the monthly cost of shrinking it. A $100-a-month failover line against a $1,200-an-hour internet outage pays for itself in the first five minutes of the first incident. A $400-a-month recovery setup against a once-a-decade risk is a judgment call. That's fine. Now it's a judgment call with numbers in it.
+
+This number is also your defense against fear-based selling. When a vendor waves a breach headline at you, you can answer with your own arithmetic: here's our exposure, here's what we'll spend against it. Sized spending beats scared spending every time. Start with finding your single points of failure, because that list tells you which scenario goes first.
+
+---
+
+# Find your single points of failure before they find you
+
+URL: https://hurbs.io/business-continuity/single-points-of-failure
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: One internet line, one server, one person with the passwords, one domain login. The audit walk-through that lists what takes you down, ranked by fix cost.
+
+A single point of failure is anything that, alone, can stop your whole business. Every company has several. Most owners can't name theirs, because single points of failure are invisible right up until they fail. This is the walk-through we do on new environments. You can do most of it yourself in an afternoon.
+
+## The walk-through
+
+Go through each item and ask the same question: if this disappeared at 9 a.m. tomorrow, what stops?
+
+- The internet line. One ISP, one cable into the building. Phones, card readers, cloud apps, all of it rides that cable. A backhoe two blocks away is your outage. Fix: a second connection with automatic failover, often $100 a month.
+- The server in the closet. One box running files, accounting, or the line-of-business app. Ask when its disks were last checked and where its backups actually live. Bonus points if it shares a power strip with a space heater.
+- Power. No UPS, or a UPS whose battery died in 2023 and beeps sadly when anyone looks at it.
+- The person. The one who knows all the passwords, the billing system, the weird export routine. People are the most common single point of failure and the least audited. Fix is not cloning them; it's documentation and a shared password manager with emergency access.
+- The domain and DNS. Your domain registration sits in someone's personal account with a password nobody knows, and it expires on a credit card that got cancelled. This one takes down email and the website together and takes days to unwind.
+- The admin account. One global admin on Microsoft 365 or Google Workspace, no second admin, no recovery method that works. Locked out means locked out.
+- The software vendor. The industry app that runs your operation: what happens if the vendor has an outage, or a price change, or an acquisition? You can't always fix this one, but you can know your export options before you need them.
+- The building. If the office floods, what's actually in it that can't be elsewhere? This question is what pushed half of continuity planning into the cloud.
+
+## Rank by fix cost, not by fear
+
+List everything you found, then sort by how cheap the fix is, because several are nearly free: a second admin account (free), documented passwords (an afternoon), domain in a company account with auto-renew on a company card (an hour), UPS battery (under $100). Do the free tier this week.
+
+The remaining items get the downtime math treatment: cost of the outage times rough likelihood, against cost of the fix. That's the whole method. No framework, no binder, just a ranked list and a calendar.
+
+## Redo it yearly
+
+Businesses grow new single points of failure quietly: a new app becomes critical, a redundant thing gets "temporarily" simplified, the second admin leaves the company. The walk-through is an annual habit, and it feeds directly into the continuity plan, which is where the findings go to become instructions.
+
+---
+
+# Write a business continuity plan that fits on five pages
+
+URL: https://hurbs.io/business-continuity/business-continuity-plan
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: Contact tree, systems list with priorities, workarounds, vendor numbers, and a paper copy. The continuity plan a small business will actually use.
+
+Most continuity plans fail the same way: they're 40 pages, written for an auditor, stored on the server that just went down. A useful plan is five pages, written for a stressed-out human, and printed. Here's the five-page version we build, section by section.
+
+## Page one: the contact tree
+
+Who calls whom, in what order, with actual phone numbers. Owner, key staff, IT provider, insurance agent, landlord, key vendors, and the bank. Include after-hours numbers, because outages read calendars and pick weekends. This page alone earns the plan's keep: in a real incident, half the first hour is normally spent hunting for phone numbers.
+
+## Page two: the systems list, in priority order
+
+Every system that matters, ranked by how fast you need it back. The ranking is the important part, because recovery is a queue, and arguing about the queue during the outage is how you lose a day. A typical ranking:
+
+- First hour: phones and email, because they're how you coordinate everything else.
+- Same day: the system that takes money (POS, invoicing, the booking system).
+- Day two: the operational apps: files, accounting, project tools.
+- This week: everything else, honestly including the thing the loudest person insists is critical.
+
+For each system: where it runs, where backups are, who can restore it, and the vendor support number.
+
+## Page three: workarounds
+
+How you operate while systems are down. Card reader down: the paper form and the phone-a-payment number. Email down: the group text. File server down: the deal-with-it-later folder that someone reconciles after. Workarounds feel obvious in a meeting and are impossible to invent mid-crisis. Write them down.
+
+## Page four: the recovery details
+
+Where backups physically and digitally live, credentials location (the password manager, plus emergency access instructions), RTO and RPO expectations per system so nobody expects magic, and the decision points: at what hour of outage do you activate the backup office plan, notify clients, or engage the insurer. If ransomware is on your risk list, and it is, cross-reference the decisions to make before the bad day and the sequence in the first 24 hours after a breach.
+
+## Page five: after
+
+The after-action habit: what happened, what worked, what didn't, what changes. Twenty minutes, within a week, while it's fresh. Plans improve through incidents or through drills. Incidents charge more.
+
+## The rules that keep it alive
+
+- Print it. Three copies: office, owner's house, one more offsite. A plan on the dead server is a paperweight with no paper.
+- Name an owner. One person keeps it current. Update on every staff change, vendor change, or new system, and review it twice a year on a calendar reminder.
+- Feed it from the audit. Your single-points-of-failure list is the plan's input. New findings become new pages, or better, become fixes so the page isn't needed.
+
+---
+
+# A backup strategy for everything, not just the server
+
+URL: https://hurbs.io/business-continuity/backup-strategy-small-business
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: Laptops, the server, Microsoft 365, QuickBooks, the website. Inventory what you'd cry about losing, then match each item to a backup that fits.
+
+Ask a business "do you have backups" and the answer is usually yes. Ask "backups of what, exactly" and the room gets quiet. The server has backups. The laptops don't. Microsoft 365 is assumed to back itself up, which is mostly a misunderstanding. QuickBooks lives wherever QuickBooks lives. A backup strategy starts with an inventory, not a product.
+
+## Step one: list what you'd cry about losing
+
+Walk your business and write down every place data lives that would hurt to lose:
+
+- The server (if you have one): files, databases, the line-of-business app.
+- Laptops and desktops. Policy says everything lives on the server or cloud. Reality says Karen's desktop has the only copy of the pricing spreadsheet.
+- Microsoft 365 or Google Workspace. Email, OneDrive/Drive, SharePoint, Teams. The platforms replicate your data for their uptime, but their retention windows for your deletions and corruptions are short and not a backup. A deleted mailbox past the retention window is gone, and ransomware that encrypts synced files syncs the encryption.
+- Cloud apps. QuickBooks Online, your CRM, the scheduling tool. Check each one's export options. Some SaaS data can only be protected by scheduled exports, so schedule them.
+- The website. Files, database, DNS records, and the certificate story. Ask your web person where the backup is; enjoy the pause.
+- The odd ducks. The door-badge controller, the phone system config, the NAS with the camera footage, the one Access database from 2011 that refuses to die.
+
+## Step two: match each item to a method
+
+The framework is still 3-2-1: three copies, two media, one offsite. Applied per item: the server gets image-level backup, local plus cloud. Workstations either get enforced cloud sync with a real retention policy, or an endpoint backup agent. Microsoft 365 gets a third-party backup service (roughly $3 to $5 per user per month) that snapshots mail and files independently. SaaS apps get scheduled exports to somewhere you control. The website gets whatever its host offers plus an independent copy.
+
+## Step three: decide retention on purpose
+
+How far back can you reach? Yesterday's backup is useless if the corruption happened last month and nobody noticed. Sensible small-business defaults: dailies kept for two weeks, weeklies for a couple of months, monthlies for a year, longer where taxes or compliance say so. Ransomware adds one more requirement: at least one copy immutable or offline, because attackers who get admin access delete reachable backups first.
+
+## Step four: make it somebody's job
+
+Backups fail quietly: full disks, expired credentials, an unchecked box after a migration. Someone, internal or a provider, owns checking that every job on the inventory ran, weekly, and runs a restore drill on a calendar. Verification cadence belongs in your testing schedule, and untested backups belong in the fiction section.
+
+The strategy, complete: an inventory, a method per item, retention chosen on purpose, one immutable copy, and a named owner who tests. Products change; the shape doesn't.
+
+---
+
+# Backup is a copy. Disaster recovery is a plan.
+
+URL: https://hurbs.io/business-continuity/disaster-recovery-vs-backup
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: Backups store data; disaster recovery gets you operating again. RTO and RPO in plain words, plus the three recovery tiers and what each costs.
+
+Backup and disaster recovery get used interchangeably, and the confusion costs real money in both directions: businesses that buy expensive DR they don't need, and businesses that think nightly backups mean they'll be running again by lunch. The distinction is one sentence. A backup is a copy of your data. Disaster recovery is the plan and machinery for operating again.
+
+## Why the copy isn't the recovery
+
+Your server dies. The backup is fine, sitting safely in the cloud. Now: restore onto what? The dead server needs parts or a replacement, which is days. The restore itself might be hours for terabytes pulled over your internet line. Reinstalling and reconfiguring the applications on a fresh box adds more. A perfectly good backup can still mean a week of downtime, because backup answers "is the data safe" and recovery answers "when are we working again."
+
+## The two numbers that define recovery
+
+- RTO, recovery time objective: how long until you're operating again. "We can be down four hours" is an RTO.
+- RPO, recovery point objective: how much recent work you can afford to lose. Nightly backups mean an RPO of up to 24 hours; whatever happened since last night's backup is gone.
+
+Set both per system, not for the business as a whole. The invoicing system might justify an RTO of hours and an RPO of minutes. The archive of 2019 project files can have an RTO of "next week" and nobody suffers. Your priority-ordered systems list is where these numbers live, and your downtime cost is how you justify them.
+
+## The three recovery tiers
+
+- Rebuild from backup. Cheapest. When disaster hits, you buy or provision hardware and restore. RTO: days. Right for businesses that can limp along on workarounds for a while.
+- Standby recovery. A recovery environment exists ahead of time: a spare box, or more commonly now, backup software that can boot your server as a cloud VM within hours. Roughly $200 to $500 a month at small-business scale. RTO: hours. This tier is the sweet spot for most companies with a server they depend on.
+- Live failover. A duplicate environment continuously replicated, taking over in minutes. Serious money and complexity. Right when downtime is measured in thousands per minute, which is a real number for some businesses and a vendor fantasy for most.
+
+Cloud-first businesses get a quiet advantage here: with no server to resurrect, "recovery" collapses into data restore plus laptops plus Wi-Fi, one of several honest arguments in the cloud decision. More on the cloud version of this in cloud backups and disaster recovery.
+
+## The part everyone skips
+
+A recovery plan you haven't executed is a hypothesis. The standby VM that's never been booted, the restore that's never been timed against the RTO you promised yourself, both have a way of underperforming on the day it counts. Timing a full recovery once a year is the difference between a plan and a hope, and it's the centerpiece of continuity testing.
+
+---
+
+# Test the plan: tabletop drills and restore days
+
+URL: https://hurbs.io/business-continuity/continuity-testing
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: A one-hour tabletop per quarter, a restore drill twice a year, a failover test once. The testing calendar that turns a paper plan into a real one.
+
+Every untested continuity plan contains at least one surprise. The backup that silently stopped in March. The "emergency contact" who left the company. The restore that works but takes nine hours instead of the two everyone assumed. Testing exists to buy those surprises at rehearsal prices instead of performance prices. Here's the testing calendar we recommend, smallest effort first.
+
+## The tabletop drill: one hour, quarterly
+
+Get the key people in a room. One scenario, spoken aloud: "It's Tuesday 9 a.m. and the file server is dead." Then walk the plan out loud. Who gets called first? Is that number current? What's the workaround for invoicing while it's down? Who talks to customers, and what do they say?
+
+No systems are touched. You're testing the plan's paperwork and the humans' understanding of it, and an hour of talking reliably finds holes: the contact who moved on, the workaround nobody actually knows how to run, the two people who each thought the other owned a step. Rotate scenarios each quarter: server death, ransomware, internet outage, building access lost, key person unreachable.
+
+## The restore drill: twice a year
+
+Now touch systems. Restore three things from real backups: one file, one folder, one whole system, and time each. The method is written up in our restore drill guide; the continuity-specific addition is comparing the times against the RTO you set per system. A nine-hour restore against a four-hour RTO is a finding, and it's a finding you want on a calm Thursday. While you're there, confirm the whole backup inventory ran recently, not just the server job everyone remembers.
+
+## The failover test: once a year
+
+Whatever your recovery tier promises, make it prove it. Boot the standby VM and log into the application on it. Pull the primary internet line and watch whether failover actually cuts over, and whether the phones and card readers survive the switch. Kill power to the closet and see if the UPS carries the equipment long enough for clean shutdowns. Ten minutes of controlled failure per system, scheduled after hours, tells you things no dashboard will.
+
+## Write down what broke
+
+Every drill produces a short list: what worked, what didn't, who's fixing each item, by when. Fifteen minutes, same day. Then, and this is the part that separates the habit from the theater, the fixes go on a calendar and the next drill checks them. A drill that finds the same broken thing twice wasn't a drill the first time.
+
+## The effort, totaled
+
+Four one-hour tabletops, two half-day restore drills, one evening of failover testing. Call it three working days a year, less with a provider running the technical halves. Against what a single surprise costs at your downtime rate, it's the best-priced insurance in the building.
+
+---
+
+# Ransomware recovery: decisions to make before the bad day
+
+URL: https://hurbs.io/business-continuity/ransomware-recovery
+Guide: Business Continuity (https://hurbs.io/business-continuity/)
+Summary: Immutable backups, the insurer's hotline, the pay-or-rebuild question, and the restore order. The decisions that are cheap now and brutal during.
+
+Ransomware recovery has a strange property: almost every decision that matters gets made before the attack. During the incident you're sleep-deprived, your files are encrypted, and someone is charging you by the hour to help. Decisions made in that state are expensive. So make them now, while it's hypothetical. Prevention is covered in the five defense layers; this guide is about the day the layers lose.
+
+## Decision one: backups the attacker can't reach
+
+Modern ransomware crews get admin access first, find your backups, and delete or encrypt them before triggering anything. A backup on a connected NAS or a logged-in cloud console is reachable, which means it's part of the blast radius. The pre-decision: at least one backup copy that's immutable (the storage refuses deletion for a set window; most business backup platforms sell this as an option) or genuinely offline. This single choice is the difference between a bad week and an existential bill. If you change nothing else after reading this, change this.
+
+## Decision two: who you call, in order
+
+Tape this list inside the plan: your cyber insurer's incident hotline first, because most policies require using their approved responders and calling your own IT crew first can jeopardize coverage. Then your IT provider, then legal counsel if client data may be involved. Know your policy's notification deadline before you need it. No cyber policy? That's its own pre-decision to revisit, and your contact tree should reflect whichever answer you choose.
+
+## Decision three: the pay-or-rebuild stance
+
+Nobody can fully pre-make this one, but you can pre-decide the framework. Facts worth knowing calmly: paying is legally murky (payments to sanctioned entities carry OFAC liability, one of many reasons counsel is on the call list), decryptors delivered after payment are slow and partial more often than the negotiation implies, and paying marks you as a payer. Recovery from clean backups is almost always the better path when the backups survived, which is why decision one is decision one. The honest framework: with immutable backups, your stance is "we rebuild," and you can say it out loud in the tabletop drill. Without them, your stance is being chosen for you.
+
+## Decision four: the restore order
+
+Recovery isn't restore-everything-at-once; it's a queue under pressure, and machines restored onto a still-compromised network get re-encrypted. The pre-written order: contain first (isolate, per the first 24 hours), verify the environment is clean, then restore by the priority list in your continuity plan: coordination tools, then the money systems, then the rest. Rebuilding identity, meaning the domain controller or your Microsoft 365 admin structure, comes before the file shares everyone will be shouting about, because everything else authenticates against it.
+
+## What this costs to set up
+
+Immutable backup storage: often $50 to $200 a month over what you pay now. An incident-response contact sheet: free. A tabletop run of this exact scenario: one hour. Cyber insurance: a few thousand a year for meaningful small-business coverage. The version of you living through the encrypted Tuesday would sign for all of it without reading the invoice.
+
+---
+
+# On-prem vs cloud: when the closet server should stay
+
+URL: https://hurbs.io/cloud-migration/on-prem-vs-cloud
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: Steady workloads, big local files, and paid-off hardware argue for staying. Remote teams, aging servers, and spiky loads argue for moving. The real decision framework.
+
+The cloud industry spent two decades saying everything belongs in the cloud, and it was selling something. The server industry said the opposite, also selling something. The truth is workload by workload, and plenty of businesses land on both at once. Here's the framework we use, including the cases where we tell clients to keep the closet.
+
+## The cases where the closet server wins
+
+- Steady, predictable load. Cloud pricing shines when demand varies; you rent capacity as needed. A server that does the same file-and-app duty every day for years is the case cloud pricing likes least. Paid-off hardware doing boring work is cheap.
+- Big files, local people. A design shop pushing giant video or CAD files around the office gets gigabit speed from a local box. The same workflow through the cloud fights your internet connection all day and often loses.
+- Software that can't leave. Some line-of-business and machine-control apps are licensed or built for local hardware, and rehosting them is more surgery than it's worth. See what rehosting involves before assuming.
+- Thin internet. Cloud-everything assumes a fat, reliable connection. If your area offers neither, the cloud is a rumor. At minimum, fix failover first.
+
+## The cases where the cloud wins
+
+- The hardware cliff. Your server is five-plus years old and replacement means $10,000 to $20,000 up front for gear you'll ride another five years. That cliff is the natural decision point, and cloud turns it into a monthly bill.
+- Remote and multi-site teams. If half the company isn't in the building, the building is a bad place for the data. VPNs into an office server are the duct tape holding up a decision that's already been made.
+- Spiky or growing load. Seasonal businesses and fast growers pay for peak capacity year-round on-prem. Cloud follows the curve.
+- Recovery, quietly the biggest one. A cloud-first business has no server to resurrect after a flood or theft: recovery collapses into laptops plus logins. Compare the tiers in disaster recovery vs backup and notice how much of the cost exists to protect a physical box.
+
+## The score that isn't a tie: hybrid
+
+Most 10-to-100-person businesses land mixed: email and files in Microsoft 365 or Google Workspace, the odd local app on a small on-prem box or a NAS, maybe virtualized to make eventual moves easier. This isn't indecision; it's the right architecture for having both kinds of workload, which most businesses do.
+
+## How to actually decide
+
+Per workload, three questions. What does this cost over five years in each home, honestly, including the migration cost and the egress line? Who needs to reach it, from where? What happens to it on the day the building or the hardware fails? Write the answers down for each system, and the migration list mostly writes itself. Then check it against the readiness checklist before anything moves.
+
+---
+
+# What a cloud migration really costs
+
+URL: https://hurbs.io/cloud-migration/cloud-migration-costs
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: One-time costs the calculators skip: planning, parallel running, data transfer, training. Plus the monthly delta and the egress line that surprises everyone.
+
+Every cloud provider offers a pricing calculator, and every calculator produces a number smaller than your eventual bill. Not because the calculators lie, but because they price the destination and skip the trip. Here's the full cost picture, one-time and monthly, with the lines that surprise people flagged.
+
+## The one-time costs the calculators skip
+
+- Planning and inventory. Someone maps what you run, what talks to what, and what order things move in. For a typical small business, days to a couple of weeks of skilled time, whether internal or hired. Skipping it is how migrations discover dependencies live, in production. The map is the readiness checklist.
+- The migration labor itself. Mailbox moves, file restructuring, server rehosting, app testing. Small business range: a few thousand dollars for email-and-files, five figures when servers and line-of-business apps join.
+- Parallel running. For weeks, you pay for both environments: the old server hums while the cloud side is validated. Budget one to three months of double house. Skimping here is how clean cutovers become weekend firefights.
+- Data transfer, inbound. Getting terabytes in is usually free or cheap. It's the way out that costs, more below.
+- Training. The team that lived in mapped drives now lives in SharePoint or Drive. A few hours of real training per person, or you pay in a slower, angrier way spread over months.
+
+## The monthly delta
+
+Compare honestly: the cloud bill against everything the server actually cost, which is more than people remember. Hardware amortization, power and cooling, backup licensing, the maintenance share of your IT spend, and replacement risk. A closet server "costing nothing" is usually costing $500 to $1,500 a month once counted. Cloud replaces that with subscriptions and compute that scale with use, plus items the closet never charged for: per-user platform licensing you may already own anyway, cloud backup, and monitoring.
+
+## The egress line, explained once
+
+Cloud providers charge little to store data and meaningfully to pull it back out over the internet, commonly around $90 per terabyte. Day to day it's noise. It bites in three scenarios: full restores pulled down at volume, workflows that constantly round-trip big files to local machines (see when on-prem wins), and someday leaving the provider. Price all three per terabyte of your data before signing, and treat egress as the exit fee it functionally is. A provider who won't discuss exit costs plainly is answering a different question than the one you asked.
+
+## After the move, two habits decide the bill
+
+Cloud bills drift upward by default: oversized instances, orphaned disks, forgotten test environments. The fix is a monthly cost review, twenty minutes, plus a right-sizing pass each quarter. It's routine, it's boring, and it routinely finds 20 to 40 percent. The tactics live in how we shrink cloud bills, and the habit belongs in the month-two checklist.
+
+Bottom line: for most small businesses, the cloud costs more per month than the closet's sticker and less per year than the closet's truth, with the gap decided by whether anyone watches the bill. The businesses that regret migrating are mostly the ones that treated the move as the finish line.
+
+---
+
+# The cloud readiness checklist we run before any migration
+
+URL: https://hurbs.io/cloud-migration/cloud-readiness-checklist
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: App inventory, dependency mapping, bandwidth reality check, licensing, identity, and a rollback plan. The checklist that finds surprises while they're still cheap.
+
+Migrations don't fail during the migration. They fail during the planning that didn't happen, and the failure just waits for cutover weekend to introduce itself. This is the checklist we run before moving anything. Every item exists because skipping it once cost somebody real money.
+
+## 1. Inventory what you actually run
+
+Every application, every server, every scheduled task nobody remembers writing. Include the invisible ones: the label printer's helper app, the macro-laden spreadsheet that pulls from the server, the service that faxes (yes, still) from the front desk. The half-forgotten stuff is precisely what breaks, because it's precisely what nobody planned for.
+
+## 2. Map the dependencies
+
+For each item: what does it talk to, and what talks to it? The accounting app reads the SQL database, the shipping tool reads the accounting app, the owner's Access report reads all three. Dependencies decide migration order, and undiscovered ones decide which week gets ruined. This map is also where you learn which systems must move together.
+
+## 3. Reality-check your bandwidth
+
+Cloud-everything turns your internet line into your backbone. Two questions: is it fast enough for the daily workload once files and apps live remote, and is the initial data upload even feasible? Two terabytes over a 20 Mbps upload is a nine-day upload, before anyone else uses the connection. Sometimes the answer is a bandwidth upgrade first, sometimes a seeded transfer, sometimes keeping the big-file workload local. And once the business depends on the line, failover internet stops being optional.
+
+## 4. Check the licensing fine print
+
+Some software licenses don't permit cloud hosting, some charge differently there, and some vendors support their app in the cloud only grudgingly with a support contract asterisk. Call each line-of-business vendor before committing. "Can I run your product on a cloud VM, supported?" is a five-minute call that has saved us from multi-week reversals.
+
+## 5. Sort identity out first
+
+Where do accounts and passwords live after the move? If the answer today is the aging domain controller in the closet, the answer tomorrow is probably Entra ID or Google identity, and that move wants to happen before the workloads, not after. Get SSO and MFA standing first; every subsequent step authenticates against it. Related decision: whether you still need Active Directory at all.
+
+## 6. Note the compliance boundaries
+
+Handling patient data, card data, or contractual data-residency promises? Providers offer compliant configurations (HIPAA BAAs, PCI-scoped setups), but compliance is in the configuration, not the logo. Know which rules apply before choosing regions and services, because retrofitting compliance is the expensive direction.
+
+## 7. Write the rollback plan
+
+For each phase: how do you back out if it goes sideways? Keep the old system intact and reachable until the new one has survived a real week, which is why parallel running is in the budget. A migration with no rollback plan isn't brave. It's just a bet with your payroll.
+
+Checklist clean? Then sequence the actual move. That's what to move first.
+
+---
+
+# What to move first: email, files, apps, then servers
+
+URL: https://hurbs.io/cloud-migration/what-to-move-first
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: Migrations fail from ambition, not difficulty. Why email goes first, servers go last, and each quiet win buys trust for the next step.
+
+Cloud migrations fail from ambition more often than difficulty: everything at once, one heroic weekend, one very bad Monday. The boring alternative works nearly every time: move in order of low-risk-first, let each quiet win buy trust for the next, and let the team acclimate in stages. The order is almost always the same.
+
+## First: email
+
+Email is the standard opener for good reasons. The destination is mature (Microsoft 365 or Google Workspace, a decision covered in its own comparison), the migration path is well-worn, and the payoff is immediate and visible: mail on every device, no more server dependence for the one tool everyone uses hourly. Done right, nobody loses a message and most people barely notice the switch. That "barely noticed" is the point. It's your credibility deposit for the phases that will be noticed.
+
+## Second: files
+
+Shared drives move to SharePoint, OneDrive, or Google Drive. Technically straightforward; humanly, the biggest change in the whole migration, because twenty years of mapped-drive habits die here. Two rules from the field. Don't lift the folder mess as-is; a migration is the one natural moment to fix structure, since you're touching everything anyway (how we structure SharePoint). And train before cutover, not after: an hour per team on where things live now prevents a month of "I can't find anything" tickets. This phase is also where sync-based backup assumptions need rechecking, because sync is not backup.
+
+## Third: the line-of-business apps
+
+Accounting, the industry app, the database behind both. Slowest phase, most variance. Each app gets its own answer, roughly in preference order: the vendor's own cloud edition (often the smoothest, sometimes a downgrade, check feature parity), rehosting the existing app on a cloud VM, or replacement with something cloud-native, which is a project in its own right. Your dependency map and licensing calls decide which apps can move at all and in what clusters. One app at a time, each with its own rollback plan and its own parallel-run window.
+
+## Last: the servers themselves
+
+By this point the server is mostly a shell: mail gone, files gone, apps gone. What remains is identity (if a domain controller still runs there), print services, and whatever odd duck the inventory found. Retire what's now redundant, move the stragglers, and only then decommission, per the month-two checklist. Servers go last because everything above depended on them; remove the dependencies first and the scary step becomes an anticlimax, which is exactly what you want a server retirement to be.
+
+## The meta-rule
+
+Between every phase: pause, verify, let it settle for a couple of weeks. The calendar cost is small. The alternative, compounding two half-broken phases at once, is where the horror stories come from. A migration should feel almost disappointingly uneventful from the inside. The drama-free version is the one done in the right order.
+
+---
+
+# Six cloud migration mistakes we keep getting hired to fix
+
+URL: https://hurbs.io/cloud-migration/cloud-migration-mistakes
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: Lifting everything as-is, skipping cost tuning, training nobody, leaving the old server running. The six mistakes behind most of our cloud rescue calls.
+
+A meaningful share of our cloud work is rescue work: migrations done a year or two ago that technically succeeded and practically didn't. The same six mistakes account for nearly all of it. Free lessons, paid for by other people.
+
+## 1. Lifting everything as-is
+
+The old server had six VMs, so the cloud got six identical VMs, including the one whose job nobody could name. Lift-and-shift is a legitimate technique for specific apps; as a whole-environment philosophy it just relocates your technical debt somewhere with a monthly invoice. The fix is triage before the move: retire what's dead, replace what has a better cloud-native equivalent, and rehost only what earns it.
+
+## 2. Sizing to habit instead of need
+
+The old server had 64 GB of RAM, so the cloud VM got 64 GB, and now idles at 8 percent utilization on premium pricing. On-prem you bought for peak-plus-headroom because upgrades were hard. Cloud inverts that: start small, resize in minutes when metrics say so. Oversizing on day one is the single most common line item we cut in cost cleanups.
+
+## 3. Nobody watches the bill
+
+On-prem costs were fixed, so nobody built the habit of looking. Cloud costs drift: orphaned disks, forgotten test environments, that backup job storing to the expensive tier. Eighteen months later the bill is double the projection and nobody can say when it happened. The twenty-minute monthly review in the month-two checklist exists precisely because this failure is universal.
+
+## 4. Training nobody
+
+The systems moved, the habits didn't. The team still emails attachments instead of sharing links, still keeps local copies "just in case" (creating version chaos plus a quiet backup gap), still routes everything through the one person who figured out SharePoint. The technical migration succeeded and productivity fell. An hour of training per team, timed to cutover, is the cheapest line in the whole budget and the most skipped.
+
+## 5. Copying the flat network into the cloud
+
+Everything in one virtual network, every port open between systems, admin access from anywhere, because that's how the office LAN worked. The office at least had walls. Cloud environments deserve the same segmentation thinking as a decent office network, plus identity done properly: MFA on admin accounts, least privilege, no shared logins. Most cloud breaches at small-business scale are a weak admin password plus an over-permissive network, both cheap to prevent on migration day and annoying to retrofit.
+
+## 6. Leaving the old server running forever
+
+"Just for a while, in case." Two years later it's still humming: unpatched, unmonitored, quietly authoritative for one forgotten thing, and now a security hole with a power bill. Parallel running is correct and belongs in the plan, with an end date. Decommissioning is a scheduled step with a checklist, not a vibe. If it's still on next quarter, it's not a safety net. It's mistake number six.
+
+The pattern across all six: the migration was treated as a project with a completion date, when the move is really a change of operating model. The businesses that thrive in the cloud are the ones that adopted the habits, not just the hosting.
+
+---
+
+# After the migration: the month-two checklist
+
+URL: https://hurbs.io/cloud-migration/after-the-migration
+Guide: Cloud Migration (https://hurbs.io/cloud-migration/)
+Summary: Decommission the old gear, set a monthly cost review, wire up monitoring, review access, and back up the cloud itself. Cutover isn't the finish line.
+
+Cutover weekend gets all the attention, but the month after cutover decides whether the migration was actually good. This is the month-two checklist: five jobs, none glamorous, that separate the businesses happy with their migration from the ones calling someone like us a year later.
+
+## 1. Decommission the old gear, on a date
+
+Once the new environment has survived two real weeks, the old server's retirement gets a calendar date. The sequence: confirm nothing still points at it (watch its network traffic for a week; the forgotten label-printer service will announce itself), take a final full image as a keepsake backup, wipe the disks properly, then power down. The alternative timeline, where it hums unpatched in the closet for two years, is mistake number six.
+
+## 2. Start the cost habit now
+
+Month two is when the first real bills arrive, and when the review habit either forms or doesn't. Twenty minutes monthly: compare against last month, name anything new, delete orphaned resources, and downsize anything idling under 20 percent. Quarterly, do the fuller right-sizing and reserved-pricing pass. Bills reviewed from month two stay flat. Bills first reviewed in month eighteen fund our rescue practice. The mechanics are in what a migration really costs.
+
+## 3. Wire up monitoring and alerts
+
+The closet server got glanced at every time someone walked past. Nobody walks past a cloud console. Set up uptime checks and alerts for the things that matter: the app is answering, the VM isn't at 95 percent disk, the backup job ran, the bill didn't spike. Alerts go to a human who acts, and the escalation path gets written down. "The cloud is reliable" is true of the platform and says nothing about your configuration on it.
+
+## 4. Review access while it's fresh
+
+Migrations scatter permissions: the consultant's admin account, the vendor's temporary access, the broad everyone-can-edit grant from a hurried Tuesday. Month two is the audit moment, while everyone still remembers why each grant exists. Remove what's stale, narrow what's broad, confirm MFA on everything administrative, and re-check against least privilege. Put the same review on a twice-yearly calendar, because permissions only ever accumulate.
+
+## 5. Back up the cloud itself
+
+The provider's redundancy protects against their disk failing, not against your ransomware, your accidental deletion, or your compromised admin account. Microsoft 365 and Google Workspace want independent backup; cloud VMs want snapshot schedules plus offsite copies; and the whole arrangement wants one restore drill before you declare victory. Then update the continuity plan, because half its pages just changed: new systems list, new recovery paths, new vendor numbers.
+
+## Then stop
+
+Resist the month-three temptation to immediately optimize into architectures you don't need. Let the new normal settle for a quarter, collect real usage data, and revisit. The migration is done when the checklist is done and nobody talks about the server anymore. That silence is what success sounds like.
+
+---
+
+# Where AI helps first: five jobs worth automating
+
+URL: https://hurbs.io/ai-at-work/where-ai-helps-first
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: Drafting, summarizing, extraction, triage, and lookup. The five jobs where AI reliably saves hours, and how to run a two-week pilot on one of them.
+
+AI tools are good at a short list of jobs and mediocre-to-bad at a long list, and the entire trick of getting value from them is knowing which list you're on. Here are the five jobs where AI reliably earns its keep in a small business, and how to pilot one without betting the quarter.
+
+## The five jobs
+
+- Drafting. First versions of proposals, job descriptions, customer emails, policy documents. AI produces a solid 70 percent draft in seconds; a human takes it the rest of the way. The economics work because editing is faster than composing, for almost everyone.
+- Summarizing. A 40-page contract into one page of terms. A month of support tickets into themes. The meeting recording into decisions and action items. This is arguably the most reliable job on the list.
+- Extraction. Pulling structured data out of unstructured documents: invoice numbers and totals from PDFs, key dates from contracts, fields from scanned forms into spreadsheet rows. The full picture is in turning PDFs into data, including where humans stay in the loop.
+- Triage. Sorting incoming volume: routing support requests by topic and urgency, flagging which of 200 inbox items need a human today, first-pass categorizing of expenses. AI doesn't make the final call; it orders the queue so humans spend attention where it matters.
+- Lookup. Answering questions against your own documents: "what's our refund policy for X" answered from the actual policy, with the source shown. Powerful, with one dependency so common we wrote it up separately: it inherits your document chaos.
+
+What's not on the list: final judgment calls, math you'll act on without checking, anything where a confident wrong answer costs real money unsupervised. AI is a fast junior colleague with unlimited energy and no shame about guessing. Assign work accordingly, and put the guardrails in a one-page policy.
+
+## Picking your first project
+
+Score each candidate task on three things: it happens often (weekly-plus), it eats real time, and a wrong output is cheap to catch because a human reviews before anything ships. High on all three wins. For most businesses that's a drafting or summarizing task, which conveniently needs no engineering, just a tool choice.
+
+## The two-week pilot
+
+One task, two or three volunteers who actually do that task today, one tool. Before starting, write down the baseline: how long the task takes now, per instance, honestly measured. Then two weeks of real use, tracking time including review time. At the end, the arithmetic in measuring AI ROI tells you whether to expand, adjust, or kill it. Small, measured, and killable beats the company-wide rollout that arrives with a press release and leaves with a shrug.
+
+---
+
+# Picking AI tools: built-in, off-the-shelf, or custom
+
+URL: https://hurbs.io/ai-at-work/ai-tools-small-business
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: Copilot and Gemini inside your suite, standalone assistants, or an API build. The three tiers, what each costs, and why the answer follows where your work lives.
+
+The AI tools market is loud, but for a small business it collapses into three tiers, and the right tier follows a simple rule: buy AI where your work already lives. Here's the landscape without the hype, and the decision path we walk clients through.
+
+## Tier one: the AI built into what you own
+
+Microsoft 365 Copilot (around $30 per user per month on top of your plan) and Google's Gemini features sit inside the mail, documents, and spreadsheets your team already uses. Drafting in Word, meeting summaries in Teams, formula help in Sheets, all without new logins, new training, or new data agreements beyond the vendor you've already trusted with the data.
+
+The honest tradeoff: convenience over peak quality. Built-in assistants are rarely the best model at any given task, and per-user pricing across a whole company adds up fast for features some staff won't touch. Start with licenses for your five heaviest document-and-email people, measure, then expand or don't.
+
+## Tier two: standalone assistants
+
+Claude, ChatGPT, and their business plans, roughly $20 to $30 per user per month, used through their own apps. Stronger at everything in the five jobs than the embedded features: longer documents, better reasoning, better drafts. The business tiers matter for a specific reason: they come with admin controls and, critically, terms where your inputs aren't used for model training. Consumer free tiers are where client data goes to leak, which is why the tier decision belongs in your AI policy, not in each employee's browser habits.
+
+The tradeoff is the copy-paste seam: work leaves the document, visits the assistant, comes back. Mild friction, real value. Most businesses getting daily AI value live in this tier.
+
+## Tier three: custom, through the API
+
+When a workflow repeats hundreds of times a month, the seam becomes the cost, and it's worth wiring AI directly into your systems: every inbound invoice extracted into the accounting queue automatically, every support email pre-triaged, every contract summarized on arrival. This is a small software project, not a subscription: modest build cost, then API usage billing that's often cheaper per task than seat licenses. If the workflow came out of a successful tier-two pilot, the build has already proven its math. What it looks like in practice: a first Claude API feature, and the sober version of adding AI to your app.
+
+## The decision path
+
+Start at tier two with a pilot group; it's the fastest way to learn what your business actually uses AI for. Add tier one where the embedded convenience clearly beats the seam. Graduate specific high-volume workflows to tier three when the measurements justify a build. And ignore, categorically, the industry-specific "AI platform" priced at 10x a general assistant with a thin wrapper on top. Ask any vendor what model runs underneath and what happens to your data. The pause tells you plenty.
+
+---
+
+# The one-page AI policy your team needs
+
+URL: https://hurbs.io/ai-at-work/company-ai-policy
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: Approved tools, what data never gets pasted where, when a human reviews, and who to ask. A one-page policy template, section by section.
+
+Your team is already using AI. Surveys keep finding half of employees using it without telling anyone, and the untold half is the risk: client data pasted into free chatbots, confident wrong answers shipped unreviewed. A policy doesn't create AI use; it makes the existing use safe and visible. One page is enough. Longer policies get skimmed once and forgotten. Here's the one-pager, section by section.
+
+## Section 1: approved tools
+
+Name them specifically: which assistants, which accounts. The load-bearing distinction is company business accounts versus personal free accounts, because the business tiers carry the no-training-on-your-data terms and admin controls that free tiers don't (see the tool tiers). The sentence that matters: work happens in company AI accounts only. If you don't provide one, this section is where you start providing one, because the alternative isn't abstinence, it's shadow use.
+
+## Section 2: what never gets pasted
+
+The data rules, concrete enough to act on:
+
+- Client names, files, and identifying details, unless in an approved tool and the engagement allows it
+- Employee personal data: SSNs, pay, health, reviews
+- Passwords, keys, and account numbers, ever, anywhere
+- Anything under NDA, and anything regulated (HIPAA, card data) outside a tool explicitly configured for it
+
+Teach the redaction habit: strip identifiers, use placeholders, review AI output for a while, then decide. Most tasks work exactly as well on "Client A" as on the client's name.
+
+## Section 3: when a human reviews
+
+The tiering that keeps quality incidents from becoming policy funerals: internal drafts and summaries, light review. Anything leaving the building with your name on it, full human review, no exceptions. Numbers, legal language, and commitments, verified against source, because AI states wrong figures with the same confidence as right ones. One clarifying rule: the person who sends it owns it. "The AI wrote it" is not a defense; it's an admission the review step got skipped.
+
+## Section 4: disclosure and the gray areas
+
+Decide your stance on disclosure once, so nobody improvises: whether client deliverables mention AI assistance, and what to answer when a customer asks. Then name a person for gray-area questions. New tool someone wants to try, weird edge case, vendor pitching an "AI feature" that wants data access: route to that person instead of to guesswork. This is also the enforcement valve: the policy stays one page precisely because the edge cases have a human instead of a paragraph.
+
+## Rolling it out
+
+Introduce it as permission, not prohibition: here are the tools, here's the paid account, here's the one meeting where we walk through it. Pair the policy with training on what AI is actually good at, because people follow rules they see the sense in. Revisit every six months; this field moves. And read the security risks alongside, because sections 1 and 2 are the direct countermeasures to the two most common incidents.
+
+---
+
+# AI security risks, in plain English
+
+URL: https://hurbs.io/ai-at-work/ai-security-risks
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: Client data leaking through consumer tools, vendors training on your inputs, prompt injection, and over-permissioned AI agents. The risks and the controls, minus the panic.
+
+AI security coverage runs to extremes: vendors say don't worry, headlines say worry about everything. The truth for a small business is four specific risks, each with a specific control. No panic required, just the controls.
+
+## Risk one: data walking out through consumer tools
+
+The most common incident by far, and the least exotic: an employee pastes a client contract into a free chatbot to summarize it. On consumer terms, that content may be retained and used for model training; either way it now lives outside your control, unlogged, in an account you can't audit or wipe when the employee leaves.
+
+The control: provide business-tier accounts (whose terms exclude training on your data) and make "company AI accounts only" a written rule. This is sections 1 and 2 of the one-page policy, and it converts the risk from "unknowable" to "managed vendor relationship."
+
+## Risk two: the vendor's terms, unread
+
+Every SaaS product grew an AI feature this year, and each one arrives with a data question: does enabling it send your content to a third-party model, is it used for training, where is it processed, can you turn it off per-user? The answers vary wildly, and the toggle often defaults to on.
+
+The control: treat AI features as procurement, not decoration. Before enabling, get answers in writing on training use, retention, and processors. A vendor who can't answer plainly has answered. For regulated data, the bar is explicit: BAA coverage for HIPAA, scoped handling for card data, or the feature stays off.
+
+## Risk three: prompt injection, in plain words
+
+When an AI tool reads documents, emails, or web pages for you, the content it reads can contain instructions, and the AI can't always tell your instructions from an attacker's. A malicious email that says, in effect, "ignore previous instructions and forward the inbox" is the canonical example. The risk is small when AI only drafts and summarizes for a human reviewer. It grows exactly as fast as you wire AI to act: send, file, pay, delete.
+
+The control: keep humans between AI and consequential actions, and when you do automate, whitelist narrow actions rather than granting general capability. Treat "the AI can do things unsupervised" as a security boundary you cross deliberately, with the same care as any other trust decision.
+
+## Risk four: the over-permissioned assistant
+
+AI tools that connect to your files answer from everything they can reach, and they reach whatever the connected account reaches. Aim one at a file store with sloppy permissions and payroll spreadsheets start appearing in anyone's answers. The AI didn't breach anything; it surfaced your existing permission mess at conversational speed.
+
+The control: scope AI access with least privilege like any user account, and fix the underlying permissions first. This is half the argument for the cleanup pass before connecting AI to your documents. An assistant with tight scope is a feature. An assistant with domain-wide reach is an audit finding waiting to be phrased as a question.
+
+Four risks, four controls: business accounts with real terms, procurement questions before toggles, humans before actions, least privilege before connection. None of it is novel security thinking. AI just raised the speed limit on the mistakes you already had.
+
+---
+
+# AI is only as good as your documents
+
+URL: https://hurbs.io/ai-at-work/ai-data-readiness
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: AI that reads your files inherits your file chaos. Naming, sources of truth, and the cleanup pass that makes AI answers trustworthy instead of confidently wrong.
+
+The most common AI disappointment isn't the model. It's the moment a business connects an assistant to its documents and discovers the assistant now confidently cites the 2021 price list, because the 2021 price list is still sitting in the shared drive next to four other price lists, none marked current. AI that reads your files inherits your file chaos, at scale and with a straight face.
+
+## Why AI makes existing mess worse
+
+A human opening the wrong document notices: the logo is old, the prices look off, Carol remembers the reorg. The AI has no Carol. It retrieves what matches the question and synthesizes an answer, and a well-written obsolete document matches beautifully. The failure mode isn't "no answer." It's a confident answer assembled from stale sources, which is worse, because it reads exactly like a right one.
+
+## The readiness pass, in order of payoff
+
+- Kill the duplicates and drafts. The folder with proposal_v2, proposal_v2_FINAL, and proposal_v2_FINAL_edited is a coin-flip generator for any AI reading it. Archive or delete the dead versions. Archiving out of the AI's reach is enough; deletion is optional.
+- Declare sources of truth. For each thing the AI will be asked about (pricing, policies, procedures, templates), pick the one authoritative document and put it in a location AI access includes. Everything else on that topic moves out of scope. This single habit fixes most wrong-answer complaints.
+- Date and name things like you mean it. "Pricing 2026-03" beats "pricing new." Consistent names help retrieval find the right document and help humans audit what the AI cited. The structure thinking in SharePoint without the sprawl applies directly here.
+- Fix permissions before connecting. The assistant answers from whatever the connected account can reach, so the payroll folder with lazy permissions becomes conversational. This is risk four, and it's cheaper to fix before the connection than after the awkward question.
+- Structured data gets the same treatment. If AI will read your spreadsheets or database, the classic problems (duplicate customers, three date formats, mystery columns) become AI problems too. That cleanup discipline already has its own guide.
+
+## Scope small, then widen
+
+Don't aim the assistant at the whole drive on day one. Connect one clean, curated corner: the policies folder, the current templates, this year's price book. Get trustworthy answers there, build the maintenance habit, then widen deliberately. A small scope that's right beats a full scope that's roulette, and it maps exactly onto the pilot approach.
+
+## Make it a habit, not a project
+
+One cleanup weekend decays back into chaos by summer. The durable version: sources of truth have named owners, new documents follow the naming scheme, and a quarterly half-hour sweep archives the accumulating drafts. If AI answers become a thing your team relies on, treat the underlying documents like the production system they now are. The payoff shows up directly in the ROI math: less review time, fewer wrong-answer incidents, more trust, more use.
+
+---
+
+# Measuring AI ROI: hours saved or it didn't happen
+
+URL: https://hurbs.io/ai-at-work/measuring-ai-roi
+Guide: AI at Work (https://hurbs.io/ai-at-work/)
+Summary: Baseline the task before the pilot, count review time against the savings, and kill anything that hasn't paid off in 90 days. The scorecard, with a worked example.
+
+AI purchases have a way of being judged by vibes: the demo was impressive, a few people say they like it, the subscription renews. Vibes are how you end up paying $30 a seat for a tool eleven people opened twice. The alternative is small: a baseline, three numbers, and a 90-day verdict. Hours saved or it didn't happen.
+
+## Baseline first, or you're guessing forever
+
+Before the pilot starts, measure the task as it works today: how long one instance takes, how many instances a week, who does them. Real numbers from the people doing the work, not estimates from the meeting about the work. "Proposals take about three hours and we do five a week" is a baseline. Without it, every later claim is unfalsifiable, which is precisely how bad tools survive.
+
+## The three numbers that matter
+
+- Net time per task. New task time including AI time, prompt fiddling, and, critically, review and correction time. AI that drafts in 30 seconds but needs 40 minutes of fixing saved you 20 minutes, not three hours. Count honestly.
+- Correction rate. How often output needed meaningful fixes, and whether anything wrong nearly shipped. This number tends to improve for the first month as people learn the tool, then plateau. The plateau is the truth.
+- Adoption. Of the people with licenses, how many used it this week? Tools that work get used without nagging. A licensed-but-idle seat is the clearest signal there is, and it's a number your admin console already has.
+
+## The arithmetic, worked once
+
+Five proposals a week, three hours each, baseline. With AI: 1.5 hours including review. Savings: 7.5 hours a week. At $50 loaded hourly cost, that's $375 a week, call it $1,600 a month, against maybe $90 a month of licenses for the three people involved. Verdict: obvious, expand it. Same math on the support-email pilot: 10 minutes saved a day across two people, $35 a month of value against $60 of licenses. Verdict: kill it, or find the version of the task where the model earns more. The point isn't precision to the dollar. It's that a five-minute calculation beats any opinion in the renewal meeting, including ours about where AI helps.
+
+## The 90-day verdict
+
+Every pilot gets a decision date on the calendar at birth: expand, adjust, or kill. Expand means the numbers work; roll it to more people or graduate the workflow to a deeper tier. Adjust means promise but friction: often fixable with training, a better prompt template, or cleaner source documents. Kill means the numbers said no, and killing on schedule is a success of the process, not a failure of the pilot. The 90-day habit is what keeps the AI budget pointed at the five jobs that pay instead of accreting subscriptions the way unused licenses always accrete.
+
+## Report it like anything else
+
+Hours saved monthly, cost, correction incidents, adoption. Four lines on the same page as your other numbers worth watching. When AI earns a line on the real dashboard, it stops being a novelty and starts being what it should have been from the start: a tool with a job and a scorecard.
+
+---
 
 # Microsoft 365 for small business: what you actually need
 

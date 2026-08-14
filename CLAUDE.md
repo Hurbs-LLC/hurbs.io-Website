@@ -31,11 +31,15 @@ npm run deploy     # deploy to Cloudflare Workers
   - `js/main.js` — logo load-failure fallback; inlined into pages at build.
   - `img/hurbs.svg` — logo, also used as favicon.
   - `blog/` — generated blog: `index.html` + one page per post. Never edit these by hand.
+  - `guides/`, `managed-it/`, `business-continuity/`, `cloud-migration/`, `ai-at-work/` — generated guide hubs (Atlassian-style pillar + spoke pages: `/guides/` index, `/<hub>/` pillar, `/<hub>/<article>` spokes). Never edit by hand.
   - `sitemap.xml`, `robots.txt` — generated.
 - `tools/` — committed generators (Python, stdlib only):
   - `blog_data.py` — post registry (slug, title, lane, type, description, chips it covers) + `LANES`, `CHIP_TO_SLUG`, `FEATURED` card picks.
   - `posts/<slug>.html` — post body fragments (article HTML only, no h1/head; template adds chrome and CTA).
-  - `gen_blog.py` — builds `public/blog/`, sitemap, robots. Skips registry entries with no fragment.
+  - `gen_blog.py` — builds `public/blog/`, sitemap, robots, llms.txt (all of which include the guide hubs). Skips registry entries with no fragment.
+  - `hub_data.py` — guide hub registry: `HUBS` (pillar defs: slug, color, lane, intro, sections) + `SPOKES` (article defs: title, hint, description, related spokes, blog-post cards). Buyer-journey topics (costs, decisions, plans); the blog stays the how-to library.
+  - `hubs/<hub>/<slug>.html` — spoke body fragments (same conventions as `posts/`).
+  - `gen_hubs.py` — builds `public/guides/` + the four hub directories. Skips spokes with no fragment.
   - `gen_services.py` — builds `public/services/`; links chips to posts via `CHIP_TO_SLUG`, adds "From the blog" cards.
   - `gen_static.py` + `pages/*.html` — index/about/contact/404 templates ({{ASSETS}}/{{JS}} placeholders). Edit page content in `tools/pages/`, never in `public/` directly.
   - `common.py` — shared head/nav/CTA/footer/card templates + the inline asset block.
