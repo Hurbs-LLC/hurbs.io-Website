@@ -1,0 +1,27 @@
+<p>The cloud industry spent two decades saying everything belongs in the cloud, and it was selling something. The server industry said the opposite, also selling something. The truth is workload by workload, and plenty of businesses land on both at once. Here's the framework we use, including the cases where we tell clients to keep the closet.</p>
+
+<h2>The cases where the closet server wins</h2>
+
+<ul>
+<li><strong>Steady, predictable load.</strong> Cloud pricing shines when demand varies; you rent capacity as needed. A server that does the same file-and-app duty every day for years is the case cloud pricing likes least. Paid-off hardware doing boring work is cheap.</li>
+<li><strong>Big files, local people.</strong> A design shop pushing giant video or CAD files around the office gets gigabit speed from a local box. The same workflow through the cloud fights your internet connection all day and often loses.</li>
+<li><strong>Software that can't leave.</strong> Some line-of-business and machine-control apps are licensed or built for local hardware, and rehosting them is more surgery than it's worth. See <a href="/blog/lift-and-shift-explained">what rehosting involves</a> before assuming.</li>
+<li><strong>Thin internet.</strong> Cloud-everything assumes a fat, reliable connection. If your area offers neither, the cloud is a rumor. At minimum, fix <a href="/blog/failover-internet">failover</a> first.</li>
+</ul>
+
+<h2>The cases where the cloud wins</h2>
+
+<ul>
+<li><strong>The hardware cliff.</strong> Your server is five-plus years old and replacement means $10,000 to $20,000 up front for gear you'll ride another five years. That cliff is the natural decision point, and cloud turns it into a monthly bill.</li>
+<li><strong>Remote and multi-site teams.</strong> If half the company isn't in the building, the building is a bad place for the data. VPNs into an office server are the duct tape holding up a decision that's already been made.</li>
+<li><strong>Spiky or growing load.</strong> Seasonal businesses and fast growers pay for peak capacity year-round on-prem. Cloud follows the curve.</li>
+<li><strong>Recovery, quietly the biggest one.</strong> A cloud-first business has no server to resurrect after a flood or theft: recovery collapses into laptops plus logins. Compare the tiers in <a href="/business-continuity/disaster-recovery-vs-backup">disaster recovery vs backup</a> and notice how much of the cost exists to protect a physical box.</li>
+</ul>
+
+<h2>The score that isn't a tie: hybrid</h2>
+
+<p>Most 10-to-100-person businesses land mixed: email and files in Microsoft 365 or Google Workspace, the odd local app on a small on-prem box or a <a href="/blog/nas-private-cloud">NAS</a>, maybe <a href="/blog/virtualization-2026">virtualized</a> to make eventual moves easier. This isn't indecision; it's <a href="/blog/hybrid-cloud-small-business">the right architecture</a> for having both kinds of workload, which most businesses do.</p>
+
+<h2>How to actually decide</h2>
+
+<p>Per workload, three questions. What does this cost over five years in each home, honestly, including the <a href="/cloud-migration/cloud-migration-costs">migration cost and the egress line</a>? Who needs to reach it, from where? What happens to it on the day the building or the hardware fails? Write the answers down for each system, and the migration list mostly writes itself. Then check it against <a href="/cloud-migration/cloud-readiness-checklist">the readiness checklist</a> before anything moves.</p>

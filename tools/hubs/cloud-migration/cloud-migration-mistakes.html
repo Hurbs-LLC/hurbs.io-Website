@@ -1,0 +1,27 @@
+<p>A meaningful share of our cloud work is rescue work: migrations done a year or two ago that technically succeeded and practically didn't. The same six mistakes account for nearly all of it. Free lessons, paid for by other people.</p>
+
+<h2>1. Lifting everything as-is</h2>
+
+<p>The old server had six VMs, so the cloud got six identical VMs, including the one whose job nobody could name. <a href="/blog/lift-and-shift-explained">Lift-and-shift</a> is a legitimate technique for specific apps; as a whole-environment philosophy it just relocates your technical debt somewhere with a monthly invoice. The fix is triage before the move: retire what's dead, replace what has a better cloud-native equivalent, and rehost only what earns it.</p>
+
+<h2>2. Sizing to habit instead of need</h2>
+
+<p>The old server had 64 GB of RAM, so the cloud VM got 64 GB, and now idles at 8 percent utilization on premium pricing. On-prem you bought for peak-plus-headroom because upgrades were hard. Cloud inverts that: start small, resize in minutes when metrics say so. Oversizing on day one is the single most common line item we cut in <a href="/blog/cloud-cost-optimization">cost cleanups</a>.</p>
+
+<h2>3. Nobody watches the bill</h2>
+
+<p>On-prem costs were fixed, so nobody built the habit of looking. Cloud costs drift: orphaned disks, forgotten test environments, that backup job storing to the expensive tier. Eighteen months later the bill is double the projection and nobody can say when it happened. The twenty-minute monthly review in <a href="/cloud-migration/after-the-migration">the month-two checklist</a> exists precisely because this failure is universal.</p>
+
+<h2>4. Training nobody</h2>
+
+<p>The systems moved, the habits didn't. The team still emails attachments instead of sharing links, still keeps local copies "just in case" (creating version chaos plus a quiet <a href="/business-continuity/backup-strategy-small-business">backup gap</a>), still routes everything through the one person who figured out SharePoint. The technical migration succeeded and productivity fell. An hour of training per team, timed to cutover, is the cheapest line in the whole <a href="/cloud-migration/cloud-migration-costs">budget</a> and the most skipped.</p>
+
+<h2>5. Copying the flat network into the cloud</h2>
+
+<p>Everything in one virtual network, every port open between systems, admin access from anywhere, because that's how the office LAN worked. The office at least had walls. Cloud environments deserve the same segmentation thinking as <a href="/blog/vlans-explained">a decent office network</a>, plus <a href="/blog/identity-access-basics">identity done properly</a>: MFA on admin accounts, least privilege, no shared logins. Most cloud breaches at small-business scale are a weak admin password plus an over-permissive network, both cheap to prevent on migration day and annoying to retrofit.</p>
+
+<h2>6. Leaving the old server running forever</h2>
+
+<p>"Just for a while, in case." Two years later it's still humming: unpatched, unmonitored, quietly authoritative for one forgotten thing, and now a security hole with a power bill. Parallel running is correct and belongs in the plan, with an end date. Decommissioning is a scheduled step with a checklist, not a vibe. If it's still on next quarter, it's not a safety net. It's mistake number six.</p>
+
+<p>The pattern across all six: the migration was treated as a project with a completion date, when the move is really a change of operating model. The businesses that thrive in the cloud are the ones that adopted the habits, not just the hosting.</p>

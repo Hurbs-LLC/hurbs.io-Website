@@ -1,0 +1,25 @@
+<p>Every cloud provider offers a pricing calculator, and every calculator produces a number smaller than your eventual bill. Not because the calculators lie, but because they price the destination and skip the trip. Here's the full cost picture, one-time and monthly, with the lines that surprise people flagged.</p>
+
+<h2>The one-time costs the calculators skip</h2>
+
+<ul>
+<li><strong>Planning and inventory.</strong> Someone maps what you run, what talks to what, and what order things move in. For a typical small business, days to a couple of weeks of skilled time, whether internal or hired. Skipping it is how migrations discover dependencies live, in production. The map is <a href="/cloud-migration/cloud-readiness-checklist">the readiness checklist</a>.</li>
+<li><strong>The migration labor itself.</strong> Mailbox moves, file restructuring, server rehosting, app testing. Small business range: a few thousand dollars for email-and-files, five figures when servers and line-of-business apps join.</li>
+<li><strong>Parallel running.</strong> For weeks, you pay for both environments: the old server hums while the cloud side is validated. Budget one to three months of double house. Skimping here is how <a href="/blog/zero-downtime-cutovers">clean cutovers</a> become weekend firefights.</li>
+<li><strong>Data transfer, inbound.</strong> Getting terabytes in is usually free or cheap. It's the way out that costs, more below.</li>
+<li><strong>Training.</strong> The team that lived in mapped drives now lives in SharePoint or Drive. A few hours of real training per person, or you pay in a slower, angrier way spread over months.</li>
+</ul>
+
+<h2>The monthly delta</h2>
+
+<p>Compare honestly: the cloud bill against everything the server actually cost, which is more than people remember. Hardware amortization, power and cooling, backup licensing, the maintenance share of your IT spend, and replacement risk. A closet server "costing nothing" is usually costing $500 to $1,500 a month once counted. Cloud replaces that with subscriptions and compute that scale with use, plus items the closet never charged for: per-user platform licensing you may already own anyway, cloud backup, and monitoring.</p>
+
+<h2>The egress line, explained once</h2>
+
+<p>Cloud providers charge little to store data and meaningfully to pull it back out over the internet, commonly around $90 per terabyte. Day to day it's noise. It bites in three scenarios: full restores pulled down at volume, workflows that constantly round-trip big files to local machines (see <a href="/cloud-migration/on-prem-vs-cloud">when on-prem wins</a>), and someday leaving the provider. Price all three per terabyte of your data before signing, and treat egress as the exit fee it functionally is. A provider who won't discuss exit costs plainly is answering a different question than the one you asked.</p>
+
+<h2>After the move, two habits decide the bill</h2>
+
+<p>Cloud bills drift upward by default: oversized instances, orphaned disks, forgotten test environments. The fix is a monthly cost review, twenty minutes, plus a right-sizing pass each quarter. It's routine, it's boring, and it routinely finds 20 to 40 percent. The tactics live in <a href="/blog/cloud-cost-optimization">how we shrink cloud bills</a>, and the habit belongs in <a href="/cloud-migration/after-the-migration">the month-two checklist</a>.</p>
+
+<p>Bottom line: for most small businesses, the cloud costs more per month than the closet's sticker and less per year than the closet's truth, with the gap decided by whether anyone watches the bill. The businesses that regret migrating are mostly the ones that treated the move as the finish line.</p>

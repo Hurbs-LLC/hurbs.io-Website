@@ -1,0 +1,25 @@
+<p>Cutover weekend gets all the attention, but the month after cutover decides whether the migration was actually good. This is the month-two checklist: five jobs, none glamorous, that separate the businesses happy with their migration from the ones calling someone like us a year later.</p>
+
+<h2>1. Decommission the old gear, on a date</h2>
+
+<p>Once the new environment has survived two real weeks, the old server's retirement gets a calendar date. The sequence: confirm nothing still points at it (watch its network traffic for a week; the forgotten label-printer service will announce itself), take a final full image as a keepsake backup, wipe the disks properly, then power down. The alternative timeline, where it hums unpatched in the closet for two years, is <a href="/cloud-migration/cloud-migration-mistakes">mistake number six</a>.</p>
+
+<h2>2. Start the cost habit now</h2>
+
+<p>Month two is when the first real bills arrive, and when the review habit either forms or doesn't. Twenty minutes monthly: compare against last month, name anything new, delete orphaned resources, and downsize anything idling under 20 percent. Quarterly, do the fuller <a href="/blog/cloud-cost-optimization">right-sizing and reserved-pricing pass</a>. Bills reviewed from month two stay flat. Bills first reviewed in month eighteen fund our rescue practice. The mechanics are in <a href="/cloud-migration/cloud-migration-costs">what a migration really costs</a>.</p>
+
+<h2>3. Wire up monitoring and alerts</h2>
+
+<p>The closet server got glanced at every time someone walked past. Nobody walks past a cloud console. Set up <a href="/blog/uptime-monitoring-alerts">uptime checks and alerts</a> for the things that matter: the app is answering, the VM isn't at 95 percent disk, the backup job ran, the bill didn't spike. Alerts go to a human who acts, and the escalation path gets written down. "The cloud is reliable" is true of the platform and says nothing about your configuration on it.</p>
+
+<h2>4. Review access while it's fresh</h2>
+
+<p>Migrations scatter permissions: the consultant's admin account, the vendor's temporary access, the broad everyone-can-edit grant from a hurried Tuesday. Month two is the audit moment, while everyone still remembers why each grant exists. Remove what's stale, narrow what's broad, confirm MFA on everything administrative, and re-check against <a href="/blog/identity-access-basics">least privilege</a>. Put the same review on a twice-yearly calendar, because permissions only ever accumulate.</p>
+
+<h2>5. Back up the cloud itself</h2>
+
+<p>The provider's redundancy protects against their disk failing, not against your ransomware, your accidental deletion, or your compromised admin account. Microsoft 365 and Google Workspace want <a href="/business-continuity/backup-strategy-small-business">independent backup</a>; cloud VMs want snapshot schedules plus offsite copies; and the whole arrangement wants one <a href="/blog/test-your-backups">restore drill</a> before you declare victory. Then update the <a href="/business-continuity/business-continuity-plan">continuity plan</a>, because half its pages just changed: new systems list, new recovery paths, new vendor numbers.</p>
+
+<h2>Then stop</h2>
+
+<p>Resist the month-three temptation to immediately optimize into <a href="/blog/do-you-need-kubernetes">architectures you don't need</a>. Let the new normal settle for a quarter, collect real usage data, and revisit. The migration is done when the checklist is done and nobody talks about the server anymore. That silence is what success sounds like.</p>
