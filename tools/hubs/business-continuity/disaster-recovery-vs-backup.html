@@ -1,0 +1,28 @@
+<p>Backup and disaster recovery get used interchangeably, and the confusion costs real money in both directions: businesses that buy expensive DR they don't need, and businesses that think nightly backups mean they'll be running again by lunch. The distinction is one sentence. A backup is a copy of your data. Disaster recovery is the plan and machinery for operating again.</p>
+
+<h2>Why the copy isn't the recovery</h2>
+
+<p>Your server dies. The backup is fine, sitting safely in the cloud. Now: restore onto what? The dead server needs parts or a replacement, which is days. The restore itself might be hours for terabytes pulled over your internet line. Reinstalling and reconfiguring the applications on a fresh box adds more. A perfectly good backup can still mean a week of downtime, because backup answers "is the data safe" and recovery answers "when are we working again."</p>
+
+<h2>The two numbers that define recovery</h2>
+
+<ul>
+<li><strong>RTO, recovery time objective:</strong> how long until you're operating again. "We can be down four hours" is an RTO.</li>
+<li><strong>RPO, recovery point objective:</strong> how much recent work you can afford to lose. Nightly backups mean an RPO of up to 24 hours; whatever happened since last night's backup is gone.</li>
+</ul>
+
+<p>Set both per system, not for the business as a whole. The invoicing system might justify an RTO of hours and an RPO of minutes. The archive of 2019 project files can have an RTO of "next week" and nobody suffers. Your <a href="/business-continuity/business-continuity-plan">priority-ordered systems list</a> is where these numbers live, and your <a href="/business-continuity/cost-of-downtime">downtime cost</a> is how you justify them.</p>
+
+<h2>The three recovery tiers</h2>
+
+<ul>
+<li><strong>Rebuild from backup.</strong> Cheapest. When disaster hits, you buy or provision hardware and restore. RTO: days. Right for businesses that can limp along on workarounds for a while.</li>
+<li><strong>Standby recovery.</strong> A recovery environment exists ahead of time: a spare box, or more commonly now, backup software that can boot your server as a cloud VM within hours. Roughly $200 to $500 a month at small-business scale. RTO: hours. This tier is the sweet spot for most companies with a server they depend on.</li>
+<li><strong>Live failover.</strong> A duplicate environment continuously replicated, taking over in minutes. Serious money and complexity. Right when downtime is measured in thousands per minute, which is a real number for some businesses and a vendor fantasy for most.</li>
+</ul>
+
+<p>Cloud-first businesses get a quiet advantage here: with no server to resurrect, "recovery" collapses into data restore plus laptops plus Wi-Fi, one of several honest arguments in <a href="/cloud-migration/on-prem-vs-cloud">the cloud decision</a>. More on the cloud version of this in <a href="/blog/cloud-backup-disaster-recovery">cloud backups and disaster recovery</a>.</p>
+
+<h2>The part everyone skips</h2>
+
+<p>A recovery plan you haven't executed is a hypothesis. The standby VM that's never been booted, the restore that's never been timed against the RTO you promised yourself, both have a way of underperforming on the day it counts. Timing a full recovery once a year is the difference between a plan and a hope, and it's the centerpiece of <a href="/business-continuity/continuity-testing">continuity testing</a>.</p>

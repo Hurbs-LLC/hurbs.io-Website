@@ -1,0 +1,28 @@
+<p>Ask a business "do you have backups" and the answer is usually yes. Ask "backups of what, exactly" and the room gets quiet. The server has backups. The laptops don't. Microsoft 365 is assumed to back itself up, which is mostly a misunderstanding. QuickBooks lives wherever QuickBooks lives. A backup strategy starts with an inventory, not a product.</p>
+
+<h2>Step one: list what you'd cry about losing</h2>
+
+<p>Walk your business and write down every place data lives that would hurt to lose:</p>
+
+<ul>
+<li><strong>The server</strong> (if you have one): files, databases, the line-of-business app.</li>
+<li><strong>Laptops and desktops.</strong> Policy says everything lives on the server or cloud. Reality says Karen's desktop has the only copy of the pricing spreadsheet.</li>
+<li><strong>Microsoft 365 or Google Workspace.</strong> Email, OneDrive/Drive, SharePoint, Teams. The platforms replicate your data for their uptime, but their retention windows for your deletions and corruptions are short and not a backup. A deleted mailbox past the retention window is gone, and ransomware that encrypts synced files syncs the encryption.</li>
+<li><strong>Cloud apps.</strong> QuickBooks Online, your CRM, the scheduling tool. Check each one's export options. Some SaaS data can only be protected by scheduled exports, so schedule them.</li>
+<li><strong>The website.</strong> Files, database, DNS records, and the certificate story. Ask your web person where the backup is; enjoy the pause.</li>
+<li><strong>The odd ducks.</strong> The door-badge controller, the phone system config, the NAS with the camera footage, the one Access database from 2011 that refuses to die.</li>
+</ul>
+
+<h2>Step two: match each item to a method</h2>
+
+<p>The framework is still <a href="/blog/321-backup-rule">3-2-1</a>: three copies, two media, one offsite. Applied per item: the server gets image-level backup, local plus cloud. Workstations either get enforced cloud sync with a real retention policy, or an endpoint backup agent. Microsoft 365 gets a third-party backup service (roughly $3 to $5 per user per month) that snapshots mail and files independently. SaaS apps get scheduled exports to somewhere you control. The website gets whatever its host offers plus an independent copy.</p>
+
+<h2>Step three: decide retention on purpose</h2>
+
+<p>How far back can you reach? Yesterday's backup is useless if the corruption happened last month and nobody noticed. Sensible small-business defaults: dailies kept for two weeks, weeklies for a couple of months, monthlies for a year, longer where taxes or compliance say so. <a href="/business-continuity/ransomware-recovery">Ransomware</a> adds one more requirement: at least one copy immutable or offline, because attackers who get admin access delete reachable backups first.</p>
+
+<h2>Step four: make it somebody's job</h2>
+
+<p>Backups fail quietly: full disks, expired credentials, an unchecked box after a migration. Someone, internal or <a href="/managed-it/">a provider</a>, owns checking that every job on the inventory ran, weekly, and runs a <a href="/blog/test-your-backups">restore drill</a> on a calendar. Verification cadence belongs in <a href="/business-continuity/continuity-testing">your testing schedule</a>, and untested backups belong in the fiction section.</p>
+
+<p>The strategy, complete: an inventory, a method per item, retention chosen on purpose, one immutable copy, and a named owner who tests. Products change; the shape doesn't.</p>

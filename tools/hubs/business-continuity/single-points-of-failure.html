@@ -1,0 +1,26 @@
+<p>A single point of failure is anything that, alone, can stop your whole business. Every company has several. Most owners can't name theirs, because single points of failure are invisible right up until they fail. This is the walk-through we do on new environments. You can do most of it yourself in an afternoon.</p>
+
+<h2>The walk-through</h2>
+
+<p>Go through each item and ask the same question: if this disappeared at 9 a.m. tomorrow, what stops?</p>
+
+<ul>
+<li><strong>The internet line.</strong> One ISP, one cable into the building. Phones, card readers, cloud apps, all of it rides that cable. A backhoe two blocks away is your outage. Fix: <a href="/blog/failover-internet">a second connection with automatic failover</a>, often $100 a month.</li>
+<li><strong>The server in the closet.</strong> One box running files, accounting, or the line-of-business app. Ask when its disks were last checked and where its <a href="/blog/321-backup-rule">backups</a> actually live. Bonus points if it shares a power strip with a space heater.</li>
+<li><strong>Power.</strong> No <a href="/blog/ups-power-protection">UPS</a>, or a UPS whose battery died in 2023 and beeps sadly when anyone looks at it.</li>
+<li><strong>The person.</strong> The one who knows all the passwords, the billing system, the weird export routine. People are the most common single point of failure and the least audited. Fix is not cloning them; it's <a href="/blog/it-documentation">documentation</a> and a shared password manager with emergency access.</li>
+<li><strong>The domain and DNS.</strong> Your domain registration sits in someone's personal account with a password nobody knows, and it expires on a credit card that got cancelled. This one takes down email and the website together and takes days to unwind.</li>
+<li><strong>The admin account.</strong> One global admin on Microsoft 365 or Google Workspace, no second admin, no recovery method that works. Locked out means locked out.</li>
+<li><strong>The software vendor.</strong> The industry app that runs your operation: what happens if the vendor has an outage, or a price change, or an acquisition? You can't always fix this one, but you can know your export options before you need them.</li>
+<li><strong>The building.</strong> If the office floods, what's actually in it that can't be elsewhere? This question is what pushed half of continuity planning into the cloud.</li>
+</ul>
+
+<h2>Rank by fix cost, not by fear</h2>
+
+<p>List everything you found, then sort by how cheap the fix is, because several are nearly free: a second admin account (free), documented passwords (an afternoon), domain in a company account with auto-renew on a company card (an hour), UPS battery (under $100). Do the free tier this week.</p>
+
+<p>The remaining items get the <a href="/business-continuity/cost-of-downtime">downtime math</a> treatment: cost of the outage times rough likelihood, against cost of the fix. That's the whole method. No framework, no binder, just a ranked list and a calendar.</p>
+
+<h2>Redo it yearly</h2>
+
+<p>Businesses grow new single points of failure quietly: a new app becomes critical, a redundant thing gets "temporarily" simplified, the second admin leaves the company. The walk-through is an annual habit, and it feeds directly into <a href="/business-continuity/business-continuity-plan">the continuity plan</a>, which is where the findings go to become instructions.</p>

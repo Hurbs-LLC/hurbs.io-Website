@@ -1,0 +1,38 @@
+<p>Most continuity plans fail the same way: they're 40 pages, written for an auditor, stored on the server that just went down. A useful plan is five pages, written for a stressed-out human, and printed. Here's the five-page version we build, section by section.</p>
+
+<h2>Page one: the contact tree</h2>
+
+<p>Who calls whom, in what order, with actual phone numbers. Owner, key staff, IT provider, insurance agent, landlord, key vendors, and the bank. Include after-hours numbers, because outages read calendars and pick weekends. This page alone earns the plan's keep: in a real incident, half the first hour is normally spent hunting for phone numbers.</p>
+
+<h2>Page two: the systems list, in priority order</h2>
+
+<p>Every system that matters, ranked by how fast you need it back. The ranking is the important part, because recovery is a queue, and arguing about the queue during the outage is how you lose a day. A typical ranking:</p>
+
+<ul>
+<li><strong>First hour:</strong> phones and email, because they're how you coordinate everything else.</li>
+<li><strong>Same day:</strong> the system that takes money (POS, invoicing, the booking system).</li>
+<li><strong>Day two:</strong> the operational apps: files, accounting, project tools.</li>
+<li><strong>This week:</strong> everything else, honestly including the thing the loudest person insists is critical.</li>
+</ul>
+
+<p>For each system: where it runs, where backups are, who can restore it, and the vendor support number.</p>
+
+<h2>Page three: workarounds</h2>
+
+<p>How you operate while systems are down. Card reader down: the paper form and the phone-a-payment number. Email down: the group text. File server down: the deal-with-it-later folder that someone reconciles after. Workarounds feel obvious in a meeting and are impossible to invent mid-crisis. Write them down.</p>
+
+<h2>Page four: the recovery details</h2>
+
+<p>Where backups physically and digitally live, credentials location (the password manager, plus emergency access instructions), <a href="/business-continuity/disaster-recovery-vs-backup">RTO and RPO expectations</a> per system so nobody expects magic, and the decision points: at what hour of outage do you activate the backup office plan, notify clients, or engage the insurer. If ransomware is on your risk list, and it is, cross-reference <a href="/business-continuity/ransomware-recovery">the decisions to make before the bad day</a> and the sequence in <a href="/blog/first-24-hours-after-breach">the first 24 hours after a breach</a>.</p>
+
+<h2>Page five: after</h2>
+
+<p>The after-action habit: what happened, what worked, what didn't, what changes. Twenty minutes, within a week, while it's fresh. Plans improve through incidents or through <a href="/business-continuity/continuity-testing">drills</a>. Incidents charge more.</p>
+
+<h2>The rules that keep it alive</h2>
+
+<ul>
+<li><strong>Print it.</strong> Three copies: office, owner's house, one more offsite. A plan on the dead server is a paperweight with no paper.</li>
+<li><strong>Name an owner.</strong> One person keeps it current. Update on every staff change, vendor change, or new system, and review it twice a year on a calendar reminder.</li>
+<li><strong>Feed it from the audit.</strong> Your <a href="/business-continuity/single-points-of-failure">single-points-of-failure list</a> is the plan's input. New findings become new pages, or better, become fixes so the page isn't needed.</li>
+</ul>

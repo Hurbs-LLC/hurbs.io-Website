@@ -1,0 +1,23 @@
+<p>Every untested continuity plan contains at least one surprise. The backup that silently stopped in March. The "emergency contact" who left the company. The restore that works but takes nine hours instead of the two everyone assumed. Testing exists to buy those surprises at rehearsal prices instead of performance prices. Here's the testing calendar we recommend, smallest effort first.</p>
+
+<h2>The tabletop drill: one hour, quarterly</h2>
+
+<p>Get the key people in a room. One scenario, spoken aloud: "It's Tuesday 9 a.m. and the file server is dead." Then walk <a href="/business-continuity/business-continuity-plan">the plan</a> out loud. Who gets called first? Is that number current? What's the workaround for invoicing while it's down? Who talks to customers, and what do they say?</p>
+
+<p>No systems are touched. You're testing the plan's paperwork and the humans' understanding of it, and an hour of talking reliably finds holes: the contact who moved on, the workaround nobody actually knows how to run, the two people who each thought the other owned a step. Rotate scenarios each quarter: server death, <a href="/business-continuity/ransomware-recovery">ransomware</a>, internet outage, building access lost, key person unreachable.</p>
+
+<h2>The restore drill: twice a year</h2>
+
+<p>Now touch systems. Restore three things from real backups: one file, one folder, one whole system, and time each. The method is written up in <a href="/blog/test-your-backups">our restore drill guide</a>; the continuity-specific addition is comparing the times against the <a href="/business-continuity/disaster-recovery-vs-backup">RTO you set per system</a>. A nine-hour restore against a four-hour RTO is a finding, and it's a finding you want on a calm Thursday. While you're there, confirm the <a href="/business-continuity/backup-strategy-small-business">whole backup inventory</a> ran recently, not just the server job everyone remembers.</p>
+
+<h2>The failover test: once a year</h2>
+
+<p>Whatever your recovery tier promises, make it prove it. Boot the standby VM and log into the application on it. Pull the primary internet line and watch whether <a href="/blog/failover-internet">failover</a> actually cuts over, and whether the phones and card readers survive the switch. Kill power to the closet and see if the <a href="/blog/ups-power-protection">UPS</a> carries the equipment long enough for clean shutdowns. Ten minutes of controlled failure per system, scheduled after hours, tells you things no dashboard will.</p>
+
+<h2>Write down what broke</h2>
+
+<p>Every drill produces a short list: what worked, what didn't, who's fixing each item, by when. Fifteen minutes, same day. Then, and this is the part that separates the habit from the theater, the fixes go on a calendar and the next drill checks them. A drill that finds the same broken thing twice wasn't a drill the first time.</p>
+
+<h2>The effort, totaled</h2>
+
+<p>Four one-hour tabletops, two half-day restore drills, one evening of failover testing. Call it three working days a year, less with <a href="/managed-it/">a provider</a> running the technical halves. Against what a single surprise costs at <a href="/business-continuity/cost-of-downtime">your downtime rate</a>, it's the best-priced insurance in the building.</p>
