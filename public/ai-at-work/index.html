@@ -19,6 +19,8 @@
   <meta name="twitter:description" content="A practical guide to AI for small business: where AI actually saves hours, which tools to buy, the one-page policy to write, and how to measure whether it paid off.">
   <meta name="twitter:image" content="https://hurbs.io/img/og.png">
   <script type="application/ld+json">[{"@context":"https://schema.org","@type":"CollectionPage","name":"AI at Work guide","description":"A practical guide to AI for small business: where AI actually saves hours, which tools to buy, the one-page policy to write, and how to measure whether it paid off.","url":"https://hurbs.io/ai-at-work/","publisher":{"@type":"Organization","name":"Hurbs LLC","url":"https://hurbs.io","logo":{"@type":"ImageObject","url":"https://hurbs.io/img/hurbs.svg"}},"hasPart":[{"@type":"Article","headline":"Where AI helps first: five jobs worth automating","description":"Drafting, summarizing, extraction, triage, and lookup. The five jobs where AI reliably saves hours, and how to run a two-week pilot on one of them.","url":"https://hurbs.io/ai-at-work/where-ai-helps-first"},{"@type":"Article","headline":"Picking AI tools: built-in, off-the-shelf, or custom","description":"Copilot and Gemini inside your suite, standalone assistants, or an API build. The three tiers, what each costs, and why the answer follows where your work lives.","url":"https://hurbs.io/ai-at-work/ai-tools-small-business"},{"@type":"Article","headline":"The one-page AI policy your team needs","description":"Approved tools, what data never gets pasted where, when a human reviews, and who to ask. A one-page policy template, section by section.","url":"https://hurbs.io/ai-at-work/company-ai-policy"},{"@type":"Article","headline":"AI security risks, in plain English","description":"Client data leaking through consumer tools, vendors training on your inputs, prompt injection, and over-permissioned AI agents. The risks and the controls, minus the panic.","url":"https://hurbs.io/ai-at-work/ai-security-risks"},{"@type":"Article","headline":"AI is only as good as your documents","description":"AI that reads your files inherits your file chaos. Naming, sources of truth, and the cleanup pass that makes AI answers trustworthy instead of confidently wrong.","url":"https://hurbs.io/ai-at-work/ai-data-readiness"},{"@type":"Article","headline":"Measuring AI ROI: hours saved or it didn't happen","description":"Baseline the task before the pilot, count review time against the savings, and kill anything that hasn't paid off in 90 days. The scorecard, with a worked example.","url":"https://hurbs.io/ai-at-work/measuring-ai-roi"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://hurbs.io/guides/"},{"@type":"ListItem","position":2,"name":"AI at Work","item":"https://hurbs.io/ai-at-work/"}]}]</script>
+  <link rel="icon" href="/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/alfa-slab-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/archivo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -1117,6 +1119,23 @@ a.hero-phone:hover { color: var(--brick); }
   margin: 0 0 36px;
 }
 
+.founder {
+  padding: 64px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+}
+
+.founder h2 {
+  font: 400 32px 'Alfa Slab One', serif;
+  margin: 0 0 16px;
+}
+
+.founder p {
+  font: 400 18.5px/1.7 Archivo, sans-serif;
+  color: var(--body);
+  max-width: 680px;
+  margin: 0;
+}
+
 /* ---------- Contact page ---------- */
 
 .contact {
@@ -1482,6 +1501,9 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
   }
   .story-photo { flex: none; height: 320px; }
 
+  .founder { padding-top: 48px; padding-bottom: 48px; }
+  .founder h2 { font-size: 28px; }
+
   .blog-cards { grid-template-columns: 1fr; }
   .post-hero { padding-top: 44px; padding-bottom: 36px; }
   .post-hero h1 { font-size: 30px; }
@@ -1637,6 +1659,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
 
   <footer class="footer">
     <span>© 2026 Hurbs LLC</span>
+    <span>Founder, <a href="https://masonherbel.com/">Mason Herbel</a></span>
     <span>Part of the <a href="https://lepida.io">Lepida</a> family</span>
   </footer>
 </div>

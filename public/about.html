@@ -18,6 +18,9 @@
   <meta name="twitter:title" content="About | Hurbs LLC">
   <meta name="twitter:description" content="Hurbs is Mason Herbel's IT shop. One name on the email, a bench of programmers and IT pros across the country behind it. Building and fixing since 2012.">
   <meta name="twitter:image" content="https://hurbs.io/img/og.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","url":"https://hurbs.io/about","about":{"@type":"ProfessionalService","name":"Hurbs LLC","url":"https://hurbs.io/","founder":{"@type":"Person","@id":"https://masonherbel.com/#person","name":"Mason Herbel","url":"https://masonherbel.com/","sameAs":["https://linkedin.com/in/mason-herbel","https://instagram.com/masonherbel","https://youtube.com/@MasonHerbel"]}}}</script>
+  <link rel="icon" href="/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/alfa-slab-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/archivo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -1116,6 +1119,23 @@ a.hero-phone:hover { color: var(--brick); }
   margin: 0 0 36px;
 }
 
+.founder {
+  padding: 64px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+}
+
+.founder h2 {
+  font: 400 32px 'Alfa Slab One', serif;
+  margin: 0 0 16px;
+}
+
+.founder p {
+  font: 400 18.5px/1.7 Archivo, sans-serif;
+  color: var(--body);
+  max-width: 680px;
+  margin: 0;
+}
+
 /* ---------- Contact page ---------- */
 
 .contact {
@@ -1481,6 +1501,9 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
   }
   .story-photo { flex: none; height: 320px; }
 
+  .founder { padding-top: 48px; padding-bottom: 48px; }
+  .founder h2 { font-size: 28px; }
+
   .blog-cards { grid-template-columns: 1fr; }
   .post-hero { padding-top: 44px; padding-bottom: 36px; }
   .post-hero h1 { font-size: 30px; }
@@ -1530,6 +1553,11 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
     </div>
   </section>
 
+  <section class="founder">
+    <h2>Founder</h2>
+    <p><a href="https://masonherbel.com/">Mason Herbel</a> started Hurbs in 2012 and still runs the shop.</p>
+  </section>
+
   <section class="how">
     <h2>How we work</h2>
     <div class="why-grid">
@@ -1559,6 +1587,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
 
   <footer class="footer">
     <span>© 2026 Hurbs LLC</span>
+    <span>Founder, <a href="https://masonherbel.com/">Mason Herbel</a></span>
     <span>Part of the <a href="https://lepida.io">Lepida</a> family</span>
   </footer>
 </div>
