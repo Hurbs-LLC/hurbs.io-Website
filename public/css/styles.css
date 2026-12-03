@@ -544,6 +544,23 @@ a.hero-phone:hover { color: var(--brick); }
   margin: 0 0 36px;
 }
 
+.founder {
+  padding: 64px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+}
+
+.founder h2 {
+  font: 400 32px 'Alfa Slab One', serif;
+  margin: 0 0 16px;
+}
+
+.founder p {
+  font: 400 18.5px/1.7 Archivo, sans-serif;
+  color: var(--body);
+  max-width: 680px;
+  margin: 0;
+}
+
 /* ---------- Contact page ---------- */
 
 .contact {
@@ -908,6 +925,9 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
     padding-bottom: 48px;
   }
   .story-photo { flex: none; height: 320px; }
+
+  .founder { padding-top: 48px; padding-bottom: 48px; }
+  .founder h2 { font-size: 28px; }
 
   .blog-cards { grid-template-columns: 1fr; }
   .post-hero { padding-top: 44px; padding-bottom: 36px; }

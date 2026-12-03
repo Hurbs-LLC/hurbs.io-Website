@@ -18,7 +18,9 @@
   <meta name="twitter:title" content="Hurbs LLC | Honest I.T.">
   <meta name="twitter:description" content="Honest I.T. for businesses that would rather not think about IT. We fix, build, and protect your tech, remotely from LA and Houston or on-site anywhere in the country.">
   <meta name="twitter:image" content="https://hurbs.io/img/og.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Hurbs LLC","url":"https://hurbs.io/","logo":"https://hurbs.io/img/hurbs.svg","image":"https://hurbs.io/img/og.png","description":"Hands-on IT services: support, cloud, cybersecurity, custom software, networks, data and AI analytics, digital transformation, and IT staffing. Based in Los Angeles, headquartered in Houston. On-site anywhere in the US.","email":"mason@hurbs.io","telephone":"+18324574317","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"areaServed":"US","founder":{"@type":"Person","name":"Mason Herbel"},"foundingDate":"2012","parentOrganization":{"@type":"Organization","name":"Lepida"},"sameAs":["https://github.com/Hurbs-LLC"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Hurbs LLC","url":"https://hurbs.io/","logo":"https://hurbs.io/img/hurbs.svg","image":"https://hurbs.io/img/og.png","description":"Hands-on IT services: support, cloud, cybersecurity, custom software, networks, data and AI analytics, digital transformation, and IT staffing. Based in Los Angeles, headquartered in Houston. On-site anywhere in the US.","email":"mason@hurbs.io","telephone":"+18324574317","address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"areaServed":"US","founder":{"@type":"Person","@id":"https://masonherbel.com/#person","name":"Mason Herbel","url":"https://masonherbel.com/","sameAs":["https://linkedin.com/in/mason-herbel","https://instagram.com/masonherbel","https://youtube.com/@MasonHerbel"]},"foundingDate":"2021-08-05","parentOrganization":{"@type":"Organization","@id":"https://lepida.io/#organization","name":"Lepida Group"},"sameAs":["https://github.com/Hurbs-LLC"]}</script>
+  <link rel="icon" href="/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/alfa-slab-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/archivo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -1117,6 +1119,23 @@ a.hero-phone:hover { color: var(--brick); }
   margin: 0 0 36px;
 }
 
+.founder {
+  padding: 64px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+}
+
+.founder h2 {
+  font: 400 32px 'Alfa Slab One', serif;
+  margin: 0 0 16px;
+}
+
+.founder p {
+  font: 400 18.5px/1.7 Archivo, sans-serif;
+  color: var(--body);
+  max-width: 680px;
+  margin: 0;
+}
+
 /* ---------- Contact page ---------- */
 
 .contact {
@@ -1482,6 +1501,9 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
   }
   .story-photo { flex: none; height: 320px; }
 
+  .founder { padding-top: 48px; padding-bottom: 48px; }
+  .founder h2 { font-size: 28px; }
+
   .blog-cards { grid-template-columns: 1fr; }
   .post-hero { padding-top: 44px; padding-bottom: 36px; }
   .post-hero h1 { font-size: 30px; }
@@ -1516,7 +1538,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
   </nav>
 
   <header class="hero">
-    <div class="kicker">GROWING INNOVATION SINCE 2012</div>
+    <div class="kicker">FIXING COMPUTERS SINCE 2012</div>
     <h1>HONEST I.T.</h1>
     <p class="hero-sub">for businesses that would rather not think about IT.</p>
     <p class="hero-body">Mason Herbel's crew. We fix, build, and protect your tech, remotely from LA and Houston or on your doorstep anywhere in the country.</p>
@@ -1593,7 +1615,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
     <div class="stats-grid">
       <div>
         <div class="stat-num stat-num--yellow">2012</div>
-        <div class="stat-label">fixing &amp; building since</div>
+        <div class="stat-label">fixing computers since</div>
       </div>
       <div>
         <div class="stat-num stat-num--red">50</div>
@@ -1645,6 +1667,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
 
   <footer class="footer">
     <span>© 2026 Hurbs LLC</span>
+    <span>Founder, <a href="https://masonherbel.com/">Mason Herbel</a></span>
     <span>Part of the <a href="https://lepida.io">Lepida</a> family</span>
   </footer>
 </div>

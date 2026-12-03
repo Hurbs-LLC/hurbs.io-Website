@@ -19,6 +19,8 @@
   <meta name="twitter:description" content="Business continuity for small business: what downtime costs, how to write a continuity plan, backups vs disaster recovery, and the drills that prove it all works.">
   <meta name="twitter:image" content="https://hurbs.io/img/og.png">
   <script type="application/ld+json">[{"@context":"https://schema.org","@type":"CollectionPage","name":"Business Continuity guide","description":"Business continuity for small business: what downtime costs, how to write a continuity plan, backups vs disaster recovery, and the drills that prove it all works.","url":"https://hurbs.io/business-continuity/","publisher":{"@type":"Organization","name":"Hurbs LLC","url":"https://hurbs.io","logo":{"@type":"ImageObject","url":"https://hurbs.io/img/hurbs.svg"}},"hasPart":[{"@type":"Article","headline":"What an hour of downtime costs you","description":"A worked formula: lost revenue, idle payroll, recovery cost, and the slower losses. Put a dollar number on downtime so continuity spending sizes itself.","url":"https://hurbs.io/business-continuity/cost-of-downtime"},{"@type":"Article","headline":"Find your single points of failure before they find you","description":"One internet line, one server, one person with the passwords, one domain login. The audit walk-through that lists what takes you down, ranked by fix cost.","url":"https://hurbs.io/business-continuity/single-points-of-failure"},{"@type":"Article","headline":"Write a business continuity plan that fits on five pages","description":"Contact tree, systems list with priorities, workarounds, vendor numbers, and a paper copy. The continuity plan a small business will actually use.","url":"https://hurbs.io/business-continuity/business-continuity-plan"},{"@type":"Article","headline":"A backup strategy for everything, not just the server","description":"Laptops, the server, Microsoft 365, QuickBooks, the website. Inventory what you'd cry about losing, then match each item to a backup that fits.","url":"https://hurbs.io/business-continuity/backup-strategy-small-business"},{"@type":"Article","headline":"Backup is a copy. Disaster recovery is a plan.","description":"Backups store data; disaster recovery gets you operating again. RTO and RPO in plain words, plus the three recovery tiers and what each costs.","url":"https://hurbs.io/business-continuity/disaster-recovery-vs-backup"},{"@type":"Article","headline":"Test the plan: tabletop drills and restore days","description":"A one-hour tabletop per quarter, a restore drill twice a year, a failover test once. The testing calendar that turns a paper plan into a real one.","url":"https://hurbs.io/business-continuity/continuity-testing"},{"@type":"Article","headline":"Ransomware recovery: decisions to make before the bad day","description":"Immutable backups, the insurer's hotline, the pay-or-rebuild question, and the restore order. The decisions that are cheap now and brutal during.","url":"https://hurbs.io/business-continuity/ransomware-recovery"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://hurbs.io/guides/"},{"@type":"ListItem","position":2,"name":"Business Continuity","item":"https://hurbs.io/business-continuity/"}]}]</script>
+  <link rel="icon" href="/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/alfa-slab-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/archivo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -1117,6 +1119,23 @@ a.hero-phone:hover { color: var(--brick); }
   margin: 0 0 36px;
 }
 
+.founder {
+  padding: 64px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+}
+
+.founder h2 {
+  font: 400 32px 'Alfa Slab One', serif;
+  margin: 0 0 16px;
+}
+
+.founder p {
+  font: 400 18.5px/1.7 Archivo, sans-serif;
+  color: var(--body);
+  max-width: 680px;
+  margin: 0;
+}
+
 /* ---------- Contact page ---------- */
 
 .contact {
@@ -1482,6 +1501,9 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
   }
   .story-photo { flex: none; height: 320px; }
 
+  .founder { padding-top: 48px; padding-bottom: 48px; }
+  .founder h2 { font-size: 28px; }
+
   .blog-cards { grid-template-columns: 1fr; }
   .post-hero { padding-top: 44px; padding-bottom: 36px; }
   .post-hero h1 { font-size: 30px; }
@@ -1643,6 +1665,7 @@ a.chip:hover { background: var(--row-hover); color: var(--brick); }
 
   <footer class="footer">
     <span>© 2026 Hurbs LLC</span>
+    <span>Founder, <a href="https://masonherbel.com/">Mason Herbel</a></span>
     <span>Part of the <a href="https://lepida.io">Lepida</a> family</span>
   </footer>
 </div>

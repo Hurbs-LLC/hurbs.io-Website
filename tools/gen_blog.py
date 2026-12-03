@@ -358,13 +358,18 @@ SITE_BLURB = ('Hurbs LLC (hurbs.io) is Mason Herbel\'s hands-on IT shop, based i
               'Hurbs is part of the Lepida family (Lepida is the holding company).')
 
 
+FOUNDER_BLOCK = ['## Founder', '',
+                  '- Mason Herbel, founder: https://masonherbel.com/', '']
+
+
 def llms_txt(live_slugs):
-    lines = ['# Hurbs LLC', '', f'> {SITE_BLURB}', '',
-             '## Pages', '',
-             '- [Home](https://hurbs.io/): services overview and contact',
-             '- [About](https://hurbs.io/about): who Hurbs is, how we work',
-             '- [Contact](https://hurbs.io/contact): email mason@hurbs.io, (832) 457-4317',
-             '']
+    lines = ['# Hurbs LLC', '', f'> {SITE_BLURB}', '']
+    lines += FOUNDER_BLOCK
+    lines += ['## Pages', '',
+              '- [Home](https://hurbs.io/): services overview and contact',
+              '- [About](https://hurbs.io/about): who Hurbs is, how we work',
+              '- [Contact](https://hurbs.io/contact): email mason@hurbs.io, (832) 457-4317',
+              '']
     live_spoke_slugs = {s['slug'] for s in live_hub_spokes()}
     lines += ['## Guides (topic hubs)', '',
               '- [All guides](https://hurbs.io/guides/)']
@@ -391,6 +396,7 @@ def llms_txt(live_slugs):
 
 def llms_full_txt(live_slugs):
     parts = ['# Hurbs LLC: full site content', '', f'> {SITE_BLURB}', '']
+    parts += FOUNDER_BLOCK
     for s in live_hub_spokes():
         h = HUBS_BY_SLUG[s['hub']]
         body = strip_html(open(hub_fragment_path(s), encoding='utf-8').read())
