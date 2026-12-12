@@ -22,7 +22,9 @@ def _assets():
         f'  <link rel="preload" href="/fonts/{f}" as="font" type="font/woff2" crossorigin>'
         for f in ('alfa-slab-one-400-latin.woff2', 'archivo-400-latin.woff2',
                   'bricolage-grotesque-400-latin.woff2'))
-    return f'''  <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
+    return f'''  <link rel="icon" href="/img/favicon.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/hurbs.svg" type="image/svg+xml">
 {preloads}
   <style>
 {fontfaces}
@@ -94,6 +96,7 @@ def cta_band(inner=True):
 
 FOOTER = '''  <footer class="footer">
     <span>© 2026 Hurbs LLC</span>
+    <span>Founder, <a href="https://masonherbel.com/">Mason Herbel</a></span>
     <span>Part of the <a href="https://lepida.io">Lepida</a> family</span>
   </footer>
 </div>
